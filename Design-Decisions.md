@@ -22,11 +22,11 @@ Miners provide critical infrastructure for the Bitcoin eco-system and it is bene
 
 The [end-to-end design principle](http://en.wikipedia.org/wiki/End-to-end_principle) of keeping the core of the network simple proved to be very successful for the Internet, and we believe this is a good decision for blockchain applications as well. Thus, we use the blockchain for a few basic operations and keeping most of the intelligence client-side.
 
-## Distributed Hash Table
+### Distributed Hash Table
 
 The research literature in Distributed Hash Tables (DHTs) is extremeley rich and there are a number of excellent choices available for DHTs. Some of the more popular DHTs include [Chord](http://en.wikipedia.org/wiki/Chord_%28peer-to-peer%29), [Kademlia](http://en.wikipedia.org/wiki/Kademlia), [Pastry](http://en.wikipedia.org/wiki/Pastry_(DHT)) etc. We decided to use Kademlia because of a) relative simplicity of the XOR based routing algorithm and the respective analysis, b) accelerated lookups and c) availability of implementations that can be easily integrated with blockstored.
 
-#### Design overview
+### Design overview
 
 + validated sequence of operations + rules to interpret them = global consensus / agreed upon view of the system
 + 
