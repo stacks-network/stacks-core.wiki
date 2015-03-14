@@ -1,7 +1,7 @@
 ### Main Authors
 
-* [Muneeb Ali](https://onename.com/muneeb) (Onename)
-* [Ryan Shea](https://onename.com/ryanshea) (Onename)
+* [Muneeb Ali](https://onename.com/muneeb)
+* [Ryan Shea](https://onename.com/ryanshea)
 
 ### Code Contributors
 
