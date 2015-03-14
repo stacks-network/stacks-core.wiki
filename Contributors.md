@@ -13,13 +13,13 @@ A lot of people have helped with discussion/feedback on general architecture, de
 
 |Name|Organization|Openname|Contributions|
 |---|---|---|---|
-|Gavin Andresen|[Bitcoin core dev](https://github.com/gavinandresen)|[gavin](https://openname.org/gavin)|for first pushing us to implement a key-value store on top of Bitcoin using a DHT|
-|Brian Muller|OpBandit|[bmuller](https://openname.org/bmuller)|for help with his [Kademlia implementation](https://github.com/bmuller/kademlia)|
+|Gavin Andresen|[Bitcoin core dev](https://github.com/gavinandresen)|[gavin](https://onename.com/gavin)|for first pushing us to implement a key-value store on top of Bitcoin using a DHT|
+|Brian Muller|OpBandit|[bmuller](https://onename.com/bmuller)|for help with his [Kademlia implementation](https://github.com/bmuller/kademlia)|
 |Jude Nelson|[Princeton](http://www.cs.princeton.edu/~jcnelson/)|-|for weekly design discussions and issues around storage|
 |Lakshmi Subramanian|[NYU](http://cs.nyu.edu/~lakshmi/Lakshmi/Home.html)|-|for architecture reviews and security discussions|
 |Matt Corallo|[Bitcoin core dev](https://github.com/thebluematt)|-|for regular detailed feedback on the protocol design|
-|Peter Todd|[Bitcoin core dev](https://github.com/petertodd)|[petertodd](https://openname.org/petertodd)|for discussions around OP CHECKLOCKTIMEVERIFY and delaying rewards to miners|
-|Chris Pacia|Bitcoin Authenticator|[chrispacia](https://openname.org/chrispacia)|for discussions around enforcing namespace consensus and SPV compatibility|
-|Greg Slepak|okTurtles|[greg](https://openname.org/greg)|for discussions around name pricing|
-|Simon Murtha Smith||[smurthas](https://openname.org/smurthas)||
+|Peter Todd|[Bitcoin core dev](https://github.com/petertodd)|[petertodd](https://onename.com/petertodd)|for discussions around OP CHECKLOCKTIMEVERIFY and delaying rewards to miners|
+|Chris Pacia|Bitcoin Authenticator|[chrispacia](https://onename.com/chrispacia)|for discussions around enforcing namespace consensus and SPV compatibility|
+|Greg Slepak|okTurtles|[greg](https://onename.com/greg)|for discussions around name pricing|
+|Simon Murtha Smith||[smurthas](https://onename.com/smurthas)||
 |Michael Wawrzoniak|[Princeton](http://www.cs.princeton.edu/~mhw)/PlanetLab|-||
