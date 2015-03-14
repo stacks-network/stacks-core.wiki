@@ -5,11 +5,7 @@
 
 ### Code Contributors
 
-|Name|Github|Organization|
-|---|---|---|
-|---|---|---|
-* [Ibrahim Ahmed](https://onename.com/ibrahim) (Redbrick)
-* [arbedout]()
+https://github.com/openname/blockstore/graphs/contributors
 
 ### Other Contributions
 
