@@ -5,6 +5,8 @@
 
 ### Code Contributors
 
+You'll find a list of all the code contributors here:
+
 https://github.com/openname/blockstore/graphs/contributors
 
 ### Other Contributions
