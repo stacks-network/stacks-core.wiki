@@ -1,10 +1,15 @@
 ### Main Authors
 
-[Muneeb Ali](https://onename.com/muneeb) (Onename) & [Ryan Shea](https://onename.com/ryanshea) (Onename)
+* [Muneeb Ali](https://onename.com/muneeb) (Onename)
+* [Ryan Shea](https://onename.com/ryanshea) (Onename)
 
 ### Code Contributors
 
+|Name|Github|Organization|
+|---|---|---|
+|---|---|---|
 * [Ibrahim Ahmed](https://onename.com/ibrahim) (Redbrick)
+* [arbedout]()
 
 ### Other Contributions
 
