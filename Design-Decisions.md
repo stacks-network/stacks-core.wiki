@@ -14,6 +14,15 @@ Data is simply stored in the blockchain in a defined sequence, and nodes read th
 
 Storing large amounts of data in the blockchain can lead to blockchain bloat, so we decided to use a DHT for data storage while storing only hashes of the data in the blockchain, yielding virtually unlimited storage. The DHT is seamlessly integrated with blockstored.
 
+#### Data storage comparison
+
+|Method|Bytes|
+|---|---|
+|nulldata in OP_RETURN output|40|
+|nulldata in multi-sig output|66|
+|namecoin operation|520|
+|hash in nulldata, full data in DHT|unlimited|
+
 ### Registration Fees
 
 Miners provide critical infrastructure for the Bitcoin eco-system and it is beneficial to the security of the blockchain when services built on top of Bitcoin contribute to mining incentives. Therefore, we decided to pay registration fees to miners in Bitcoins instead of employing other methods like burning money or requiring usage of an altcoin/colored coin.
