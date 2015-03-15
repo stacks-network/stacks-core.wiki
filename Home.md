@@ -4,6 +4,4 @@ Then, you or anyone can perform lookups on those names and securely obtain the d
 
 Blockstore uses the Bitcoin blockchain for storing name operations and data hashes, and the Kademlia distributed hash table for storing the full data files.
 
-### Visual Overview
-
 <img src="https://s3.amazonaws.com/onenameblog/openname-bitcoin-dht-diagram-4.png" width="650"/>
