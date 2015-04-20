@@ -10,18 +10,7 @@ We introduce the notion of a virtual blockchain as operations defined by a highe
 
 ### Data Storage
 
-Storing large amounts of data in the blockchain can lead to blockchain bloat, so we decided to use a DHT for data storage while storing only hashes of the data in the blockchain, yielding virtually unlimited storage. The DHT is seamlessly integrated with blockstored.
-
-To associate data with the name, one issues an "update" operation by including a hash of the data and storing the data itself in the DHT.
-
-#### Data storage comparison
-
-|Method|Bytes|
-|---|---|
-|nulldata in OP_RETURN output|40|
-|nulldata in multi-sig output|66|
-|namecoin operation|520|
-|hash in nulldata, full data in DHT|unlimited|
+See the section on [Data Storage](https://github.com/openname/blockstore/wiki/Data-Storage).
 
 ### Cryptographic Commitment Scheme
 
