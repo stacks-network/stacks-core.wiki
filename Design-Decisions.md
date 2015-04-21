@@ -4,6 +4,7 @@ Cryptocurrency developers highly value the ability to build on the strongest and
 
 There are many different ways of storing data using a blockchain e.g.,  alt-coins (Namecoin, Datacoin), sidechains, and protocols like Counterparty that build embedded chains of consensus on top of the Bitcoin blockchain (let’s call them topchains). The security and reliability of the key-value store directly depends on the reliability and security of the underlying blockchain. Sidechains and topchains have the ability to utilize Bitcoin Core. Building on top of the most secure blockchain is important and currently that happens to be the Bitcoin blockchain.
 
+See [this page](https://github.com/openname/blockstore/wiki/Blockchain) for more details. 
 ### Virtual Blockchain
 
 We introduce the notion of a virtual blockchain as operations defined by a higher-layer protocol that are stored in transactions in a standard blockchain. If you throw away all other data (transactions that have no operations for the higher-layer protocol) and extract the operations, they form a logical chain in a linear fashion just like the underlying blockchain. From this, nodes read the sequence and interpret them with a set of defined rules, building a view of the system that should be in sync.
