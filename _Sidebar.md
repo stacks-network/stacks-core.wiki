@@ -3,6 +3,7 @@
 * [[Usage]]
 * [[Design Decisions]]
 * [[Protocol Details]]
+* [[Blockchain]]
 * [[Data Storage]]
 * [[Definitions]]
 * [[FAQ]]
