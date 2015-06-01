@@ -1,3 +1,26 @@
+Requirements:
+
+* A bitcoind peer that has a full index (i.e. `txindex` is enabled)
+* Python 2.6 or higher
+* Python distutils
+* Python pip
+
+**Building**
+
+We use distutils to package blockstore, and provide a setup.py script.  The package is built with:
+
+```
+$ python setup.py build
+```
+
+To install blockstored and all of its dependent packages, run:
+
+```
+$ sudo python setup.py install
+```
+
+**Running**
+
 To start blockstore:
 
 ```
