@@ -11,7 +11,7 @@ https://github.com/openname/blockstore/graphs/contributors
 
 A lot of people have helped with discussion/feedback on general architecture, design tradeoffs, and security. Below is a partial (and ever-growing) list:
 
-|Name|Organization|Openname|Contributions|
+|Name|Organization|Passcard|Contributions|
 |---|---|---|---|
 |Gavin Andresen|[Bitcoin core dev](https://github.com/gavinandresen)|[gavin](https://onename.com/gavin)|for first pushing us to implement a key-value store on top of Bitcoin using a DHT|
 |Brian Muller|OpBandit|[bmuller](https://onename.com/bmuller)|for help with his [Kademlia implementation](https://github.com/bmuller/kademlia)|
