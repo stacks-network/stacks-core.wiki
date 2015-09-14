@@ -10,7 +10,7 @@ Yes! While we decided to follow our instincts and build our experimental KV stor
 
 This is different from Namecoin in a few fundamental ways:
 
-1. It uses the Bitcoin blockchaink, which is the top blockchain. See above.
+1. It uses the Bitcoin blockchain, which is the top blockchain. See above.
 2. Rather than store data directly in the Blockchain, this stores the data outside of the blockchain in a DHT. This reduces blockchain bloat and allows for more data to be conveniently stored.
 3. Each namespace has a different pricing scheme for names. That means you can use a namespace with expensive names in order to avoid squatting (ideal for domains), or you can use a namespace with names that cost almost nothing, in order to save money (ideal for non-fungible tokens like trading cards), or you can go for something in the middle (ideal for usernames).
 4. Fees paid to register names go to miners instead of being burned or essentially wasted. This incentivizes mining and increases the overall security of the network.
@@ -21,11 +21,11 @@ There isn't any support for this in this repo. However, to store encrypted data,
 
 #### Can't someone just store huge files in the DHT?
 
-Currently, yes. We plan to limit the size of key-value pairs in a future release. The DHT is not meant for storage of large files (e.g. pictures, videos, etc.) and is only intended for relatively small or moderately sized plaintext files.
+No, we cap the size to 1MB. The DHT is not meant for storage of large files (e.g. pictures, videos, etc.) and is only intended for relatively small or moderately sized plaintext files.  Instead, we provide a [storage API](https://github.com/blockstack/blockstore/wiki/Data-Storage) in Blockstore to give users the ability to get, put, and delete large data from storage providers of their choosing.
 
 #### Aren't DHTs vulnerable to sybil attacks?
 
-Yes. Unfortunately like Bitcoin and other systems, sybil attacks are possible. There is no theretical solution to sybil attacks, but we can take certain practical steps to minimize the effects and risks of this. Also, keep in mind that the only type of attack possible on the DHT is the "data unavailablity" attack. Anyone can independently verify that they received the correct data by checking the hash of the data in the blockchain. 
+Yes. Unfortunately like Bitcoin and other systems, sybil attacks are possible. There is no theoretical solution to sybil attacks, but we take certain practical steps to minimize the effects and risks of this. Also, keep in mind that the only type of attack possible on the DHT is the "data unavailablity" attack. Anyone can independently verify that they received the correct data by checking the hash of the data in the blockchain. 
 
 #### Can nodes just pop in and out and confuse the network?
 
@@ -33,11 +33,11 @@ Yes, with nodes entering and exiting a DHT (a process known as churn), the routi
 
 #### Is there any incentive to run a node?
 
-Not currently, no. Only that anyone running blockstored is also by default running a full DHT node, so more users should result in more DHT nodes. If you have any ideas about explicit incentives for running DHT nodes, feel free to reach out!
+Not currently, no.  Only that anyone who turns on the DHT node feature in blockstored is also by default running a full DHT node. If you have any ideas about explicit incentives for running DHT nodes, feel free to reach out!
 
 #### Is there a layer on top of the DHT that can make it simpler to grab the data?
 
-Anyone can create a cache of all the DHT data (by using the index of the data from the blockchain). We plan on creating such caches (e.g., in memcached servers) and providing easy access to the data through an API. Remember that anyone can verify that the data they received is correct by checking the hash of the data in the blockchain (so you're not trusting the DHT or the cache server).
+Anyone can create a cache of all the DHT data by using the index of the data from the blockchain. We plan on creating such caches (e.g., in memcached servers) and providing easy access to the data through an API. Remember that anyone can verify that the data they received is correct by checking the hash of the data in the blockchain (so you're not trusting the DHT or the cache server).
 
 #### Can I build and host my own index/cache of the data in the DHT?
 
@@ -53,7 +53,7 @@ If we didn't require a step before registration, someone could just see that you
 
 #### Isn't it essentially free for miners to register names?
 
-With the current code, yes. That said, we have a fix for this (see the issues) and we'll have this taken care of before the system goes live.
+No.  All registration fees, renewal fees, and namespace creation fees are sent to the burn address 1111111111111111111114oLvT2.
 
 #### Is there support for names that don't ever expire?
 
