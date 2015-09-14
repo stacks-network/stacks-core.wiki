@@ -43,7 +43,7 @@ With name registrations, registration fees must be paid in order to provide chec
 1. the destruction of a colored coin
 1. the release of higher-than-normal mining fees to miners
 
-We went with the last choice because it contributes to mining incentives and allows users to pay for names in bitcoins, rather than having to acquire and use a colored coin.
+We went with the first choice because it prevents miners from registering names for free (a security concern) and it allows users to pay for names in bitcoins, rather than having to acquire and use a colored coin.
 
 ### End-to-end Design Principle
 
