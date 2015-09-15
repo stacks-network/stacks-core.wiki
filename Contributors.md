@@ -1,5 +1,6 @@
 ### Main Authors
 
+* [Jude Nelson](https://onename.com/judecn)
 * [Muneeb Ali](https://onename.com/muneeb)
 * [Ryan Shea](https://onename.com/ryanshea)
 
@@ -15,7 +16,6 @@ A lot of people have helped with discussion/feedback on general architecture, de
 |---|---|---|---|
 |Gavin Andresen|[Bitcoin core dev](https://github.com/gavinandresen)|[gavin](https://onename.com/gavin)|for first pushing us to implement a key-value store on top of Bitcoin using a DHT|
 |Brian Muller|OpBandit|[bmuller](https://onename.com/bmuller)|for help with his [Kademlia implementation](https://github.com/bmuller/kademlia)|
-|Jude Nelson|[Princeton](http://www.cs.princeton.edu/~jcnelson/)|-|for weekly design discussions and issues around storage|
 |Lakshmi Subramanian|[NYU](http://cs.nyu.edu/~lakshmi/Lakshmi/Home.html)|-|for architecture reviews and security discussions|
 |Matt Corallo|[Bitcoin core dev](https://github.com/thebluematt)|-|for regular detailed feedback on the protocol design|
 |Peter Todd|[Bitcoin core dev](https://github.com/petertodd)|[petertodd](https://onename.com/petertodd)|for discussions around OP CHECKLOCKTIMEVERIFY and delaying rewards to miners|
