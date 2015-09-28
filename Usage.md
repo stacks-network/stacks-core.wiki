@@ -6,7 +6,7 @@ This document is meant to provide an overview of how to get blockstore up and ru
 
 In order to install and run Blockstore, you will need the following:
 
-* Acccess to a bitcoin node with a full transaction index (i.e. `txindex` is enabled)
+* Access to a bitcoin node with a full transaction index (i.e. `txindex` is enabled)
 * Python 2.6 or higher
 * The Python distutils package
 * Python pip
