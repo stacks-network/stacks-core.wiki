@@ -172,7 +172,7 @@ This will create an empty profile for the name owner, and reveal to the world th
 To register the preordered name `swiftonsecurity.id`, the name owner would run the following command:
 
 ```
-$ blockstore-cli register swiftonsecurity.id 5KMKzs7grgyatKURCgxB7SgdeYu35poaEumJShLxPpLTBCrpy8o 199VaCaC9p95otia9e2EH7i6yZq7EWJHk2
+$ blockstore-cli register swiftonsecurity.id 199VaCaC9p95otia9e2EH7i6yZq7EWJHk2 5KMKzs7grgyatKURCgxB7SgdeYu35poaEumJShLxPpLTBCrpy8o
 ```
 
 The result of the command will contain the transaction ID in Bitcoin, which the name owner can monitor to ensure that the rest of the network accepts the register transaction.  The cost of registering is simply the cost of the mining fee and dust fees for each output.
