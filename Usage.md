@@ -111,7 +111,7 @@ Each name in Blockstore is part of a *namespace*.  The name identifies the names
 In order to register a name, the namespace must exist and be open to name registration.  You can confirm this with the `lookup_namespace` command, as follows:
 
 ```
-$ blockstore-cli lookup_namespace <namespace ID>
+$ blockstore-cli get_namespace_blockchain_record <namespace ID>
 ```
 
 This command will succeed only if the namespace is ready.  More details on namespaces can be found in the **Namespaces** section.
@@ -162,7 +162,7 @@ The name owner should wait for at least six transaction confirmations to ensure 
 This is achieved with the `register` command:
 
 ```
-$ blockstore-cli register <name.namespace> <register_address> <preorder_privatekey>
+$ blockstore-cli register <name.namespace> <preorder_privatekey> <register_address> 
 ```
 
 This will create an empty profile for the name owner, and reveal to the world the name owner's new name, Bitcoin address, and preorder public key.
@@ -172,7 +172,7 @@ This will create an empty profile for the name owner, and reveal to the world th
 To register the preordered name `swiftonsecurity.id`, the name owner would run the following command:
 
 ```
-$ blockstore-cli register swiftonsecurity.id 199VaCaC9p95otia9e2EH7i6yZq7EWJHk2 5KMKzs7grgyatKURCgxB7SgdeYu35poaEumJShLxPpLTBCrpy8o
+$ blockstore-cli register swiftonsecurity.id 5KMKzs7grgyatKURCgxB7SgdeYu35poaEumJShLxPpLTBCrpy8o 199VaCaC9p95otia9e2EH7i6yZq7EWJHk2
 ```
 
 The result of the command will contain the transaction ID in Bitcoin, which the name owner can monitor to ensure that the rest of the network accepts the register transaction.  The cost of registering is simply the cost of the mining fee and dust fees for each output.
