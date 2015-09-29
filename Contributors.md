@@ -6,7 +6,7 @@
 
 ### Code Contributors
 
-https://github.com/openname/blockstore/graphs/contributors
+https://github.com/blockstack/blockstore/graphs/contributors
 
 ### Other Contributions
 
