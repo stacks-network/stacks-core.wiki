@@ -1,15 +1,18 @@
 # Getting Started with Blockstore
 
-This document is meant to provide an overview of how to get blockstore up and running on Mac OS X, Linux, and similar UNIX-like operating systems.  It is meant to be a high-level walk-through for application developers who want to run their own Blockstore instance.  Basic proficiency with the command-line is required.
+This document is meant to provide an overview of how to get blockstore up and running on Mac OS X, Linux, and other UNIX-like operating systems.  It is meant to be a high-level walk-through for application developers who want to run their own Blockstore instance.  Basic proficiency with the command-line is required.
 
 **Requirements**
 
-In order to install and run Blockstore, you will need the following:
-
-* Access to a bitcoin node with a full transaction index (i.e. `txindex` is enabled)
-* Python 2.6 or higher
-* The Python distutils package
-* Python pip
+- [x] Acccess to a bitcoin node with a full transaction index (i.e. txindex is
+enabled). You need to be able to connect to a specific bitcoin node that stores
+each transaction. Note: This is ​*not*​ the default behavior, the `txindex` option
+has to be explicitly enabled in the node.  For example, `btcd.onename.com` has
+this feature enabled.
+- [x] [Python 2.6 or higher](https://www.python.org/). (Python 3.x not supported)
+- [x] [The Python distutils package](https://docs.python.org/2/distutils/) (Verify
+as it is not always installed with Python)
+- [x] [Python pip](https://pypi.python.org/pypi/pip)
 
 **Installing**
 
