@@ -1,6 +1,5 @@
 ## Blockstore Wiki
 * [[Home]]
-* [[Installation]]
 * [[Usage]]
 * [[Design Decisions]]
 * [[Protocol Details]]
