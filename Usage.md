@@ -108,7 +108,7 @@ A name owner can have multiple names.  The current limit is 25 per key pair, but
 
 Each name in Blockstore is part of a *namespace*.  The name identifies the namespace it belongs to by ending in ".<namespace ID>".  For example, the name `swiftonsecurity.id` belongs to the `id` namespace.
 
-In order to register a name, the namespace must exist and be open to name registration.  You can confirm this with the `lookup_namespace` command, as follows:
+In order to register a name, the namespace must exist and be open to name registration.  You can confirm this with the `get_namespace_blockchain_record` command, as follows:
 
 ```
 $ blockstore-cli get_namespace_blockchain_record <namespace ID>
@@ -185,16 +185,16 @@ All of the following examples use the [Blockstore command-line client](https://g
 
 **Looking up Names**
 
-Most of a name's associated data is stored on an external DHT run by Blockstore peers.  Only a few records are stored on the blockchain itself (Figure 1).  Blockstore provides methods for fetching either just the information from the blockchain (the `lookup` command), or the name owner's profile data stored in the DHT (the `get_name_record` command).
+Most of a name's associated data is stored on an external DHT run by Blockstore peers.  Only a few records are stored on the blockchain itself (Figure 1).  Blockstore provides methods for fetching either just the information from the blockchain (the `get_name_blockchain_record` command), or the name owner's profile data stored in the DHT (the `lookup` command).
 
 <img src="https://s3.amazonaws.com/onenameblog/openname-bitcoin-dht-diagram-4.png" width="650"/>
 
 *Figure 1: An overview of how blockchain records in Blockstore point to name profile data in the DHT*
 
-Looking up the blockchain-hosted data for a name is done with the `lookup` command.  This command fetches data stored in the Blockstore daemon itself, including the key in the DHT that refers to the name's profile data.  It is used as follows:
+Looking up the blockchain-hosted data for a name is done with the `get_name_blockchain_record` command.  This command fetches data stored in the Blockstore daemon itself, including the key in the DHT that refers to the name's profile data.  It is used as follows:
 
 ```
-$ blockstore-cli lookup <name>
+$ blockstore-cli get_name_blockchain_record <name>
 ```
 
 ***Example***
@@ -202,7 +202,7 @@ $ blockstore-cli lookup <name>
 The following command will return the information Blockstore found from the blockchain for the name `judecn.id`:
 
 ```
-$ blockstore-cli lookup judecn.id
+$ blockstore-cli get_name_blockchain_record judecn.id
 [
     {
         "address": "1KVzcgurJmTr4Cr44h6raEVtoGhm7ZZxzm",
@@ -229,10 +229,10 @@ The above record contains the current set of information Blockstore extracted fr
 
 **Getting a Name's Profile Data**
 
-Looking up the DHT-hosted data for a name is done with the `get_name_record` command.  This command fetches data from the DHT, using the `value_hash` field for the given name.  It is used as follows:
+Looking up the DHT-hosted data for a name is done with the `lookup` command.  This command fetches data from the DHT, using the `value_hash` field for the given name.  It is used as follows:
 
 ```
-$ blockstore-cli get_name_record <name>
+$ blockstore-cli lookup <name>
 ```
 
 This command returns all of the information used to construct the name's profile.  The data is pulled from the DHT, or from the storage provider(s) designated by `blockstore-cli`.
@@ -242,7 +242,7 @@ This command returns all of the information used to construct the name's profile
 The following command will return the information in the Blockstore DHT for the name `judecn.id`.  The information is **guaranteed by the blockchain to be authentic** because it must have a hash that matches the `value_hash`, and the `value_hash` was signed by `judecn.id`'s private key and was propagated to the longest blockchain fork.
 
 ```
-$ blockstore-cli get_name_record judecn.id
+$ blockstore-cli lookup judecn.id
 [
     {
         "name": {
