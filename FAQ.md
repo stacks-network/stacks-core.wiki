@@ -21,7 +21,7 @@ There isn't any support for this in this repo. However, to store encrypted data,
 
 #### Can't someone just store huge files in the DHT?
 
-No, we cap the size to 1MB. The DHT is not meant for storage of large files (e.g. pictures, videos, etc.) and is only intended for relatively small or moderately sized plaintext files.  Instead, we provide a [storage API](https://github.com/blockstack/blockstore/wiki/Data-Storage) in Blockstore to give users the ability to get, put, and delete large data from storage providers of their choosing.
+No, we currently cap the size to 8kb. The DHT is not meant for storage of large files (e.g. pictures, videos, etc.) and is only intended for relatively small or moderately sized plaintext files.  Instead, we provide a [storage API](https://github.com/blockstack/blockstore/wiki/Data-Storage) in Blockstore to give users the ability to get, put, and delete large data from storage providers of their choosing.
 
 #### Aren't DHTs vulnerable to sybil attacks?
 
