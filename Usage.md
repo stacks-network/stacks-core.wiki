@@ -10,6 +10,7 @@ each transaction. Note: This is ​*not*​ the default behavior, the `txindex` 
 has to be explicitly enabled in the node.  For example, `btcd.onename.com` has
 this feature enabled.
 - [x] [Python 2.6 or higher](https://www.python.org/). (Python 3.x not supported)
+- [x] Python 2.x development headers (in most Linux distributions, this is usually the `python-dev` or `python-devel` package).
 - [x] [The Python distutils package](https://docs.python.org/2/distutils/) (Verify
 as it is not always installed with Python)
 - [x] [Python pip](https://pypi.python.org/pypi/pip)
