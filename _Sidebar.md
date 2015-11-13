@@ -1,7 +1,13 @@
 ## Blockstore Wiki
 * [[Home]]
-* [[Fast Bootstrapping]]
-* [[Usage]]
+* Getting Started
+   * [[Installation]]
+   * [[Fast Bootstrapping]]
+   * [[Usage]]
+* How To...
+   * [[Update a Profile]]
+   * [[Transfer a Name]]
+   * [[Delete a Name]]
 * [[Design Decisions]]
 * [[Protocol Details]]
 * [[Blockchain]]
