@@ -9,7 +9,7 @@
    * [[Transfer a Name]]
    * [[Revoke a Name]]
 * Troubleshooting
-   * [[Commands don't Work]]
+   * [[Commands Don't Work]]
 * [[Design Decisions]]
 * [[Protocol Details]]
 * [[Blockchain]]
