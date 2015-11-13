@@ -26,7 +26,7 @@ The command returns a JSON object on success, where the following keys are guara
 
 On error, the command returns a JSON object with an `error` field, which maps to a string with an error message.
 
-** Example **
+**Example**
 
 Suppose `swiftonsecurity.id` stored her new profile information to `~/swiftonsecurity.json`.  Suppose her private key is `5JZAZzZo5JvCEc4x9pkNAdkLf468H4KVMMhrwcv6WKFJ9x3ZC7m`.  Then, the command to update the profile data is:
 
