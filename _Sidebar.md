@@ -8,6 +8,8 @@
    * [[Update a Profile]]
    * [[Transfer a Name]]
    * [[Delete a Name]]
+* Troubleshooting
+   * [[Commands don't Work]]
 * [[Design Decisions]]
 * [[Protocol Details]]
 * [[Blockchain]]
