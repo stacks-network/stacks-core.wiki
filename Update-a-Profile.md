@@ -51,11 +51,7 @@ When you update your profile, what happens behind the scenes is that `blockstore
 
 ## The transaction did not go through
 
-If `blockstore-cli` fails in any way, you will get an `error` message.  If it failed to send the transaction, then no money will be spent from your wallet, you will not get a `transaction_hash` back, and your profile will not be replicated (it will be as if nothing happened at all).  The steps to fix this are:
-
-* **Make sure you have enough BTC in your wallet.**  Updating your name only costs enough to pay the miner fees and dust fee.
-* **Make sure you have no unconfirmed transactions.**  A lot of miners won't accept transactions that have unconfirmed unspent outputs.  Try waiting about an hour and try again.
-* If all else fails, **try configuring Blockstore to use a different UTXO provider.**  Sometimes, a UTXO provider won't see your unspent outputs for some time.
+See the "Rejected Transactions" section in [[Commands don't Work]].
 
 ## The JSON did not get replicated
 
