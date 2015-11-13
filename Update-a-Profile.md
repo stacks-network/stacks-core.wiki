@@ -34,7 +34,7 @@ Suppose `swiftonsecurity.id` stored her new profile information to `~/swiftonsec
 $ blockstore-cli update swiftonsecurity.id "$(cat ~/swiftonsecurity.json)" 5JZAZzZo5JvCEc4x9pkNAdkLf468H4KVMMhrwcv6WKFJ9x3ZC7m
 ```
 
-Suppose the hash of `~/swiftonsecurity.json` was `1111111111111111111111111111111111111111`. Upon success, the command would return something like this:
+Suppose the hash of `~/swiftonsecurity.json` was `1111111111111111111111111111111111111111`. Upon success, the command would print some JSON with these fields (and possibly others):
 
 ```
 {
