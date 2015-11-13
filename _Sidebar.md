@@ -9,6 +9,7 @@
    * [[Transfer a Name]]
    * [[Revoke a Name]]
 * Troubleshooting
+   * [[Common Blockstore Errors]]
    * [[Commands Don't Work]]
 * [[Design Decisions]]
 * [[Protocol Details]]
