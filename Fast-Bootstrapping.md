@@ -65,7 +65,9 @@ To bootstrap, you simply copy all of these files to your Blockstore node's worki
 
 # Where to get a Trustworthy Consensus Hash
 
-Ultimately, you need to ask someone you trust to give it to you.  Here's a sample output of `blockstore-cli getinfo`, obtained from a full node:
+Ultimately, you need to ask someone you trust to give it to you.  The easiest way to do so is with the `getinfo` command.
+
+Here's a sample output of `blockstore-cli getinfo`, obtained from a full node:
 
 ```
 $ ./blockstore-cli getinfo
@@ -80,4 +82,4 @@ $ ./blockstore-cli getinfo
 ]
 ```
 
-The `last_block` field is the last block processed, and the `consensus` field is the consensus hash for that block.
+The `last_block` field is the last block processed, and the `consensus` field is the consensus hash for that block.  You need both of these fields to verify an untrusted database.
