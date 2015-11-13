@@ -69,3 +69,6 @@ $ blockstore-cli update swiftonsecurity.id "$(cat ~/swiftonsecurity.json)" 5JZAZ
 
 This command will replicate the JSON without sending another transaction.
 
+# The Update was not Accepted by Blockstore
+
+An update transaction must be accepted into the blockchain within a reasonable amount of time of being generated.  Otherwise, Blockstore will reject it because it is too out-of-date.  Today, this is on the order of four hours--the transaction must be accepted within the next 24 Bitcoin blocks.  In the unlikely event that your update gets incorporated into the main blockchain fork after more than 24 blocks have been added since you sent it, then you will need to re-issue the transaction.
