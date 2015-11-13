@@ -61,4 +61,4 @@ Unfortunately, there is nothing to do but wait for the name to expire.  The fact
 
 ## My name was transferred, but I did not do it.
 
-This usually means someone has stolen your private key.  You will need to reset the name's owner, but you will be locked out of the name for several days.  See the [[Resetting a Name]] guide.
+This usually means someone has stolen your private key.  See the [[Private Key Lost or Stolen]] page.
