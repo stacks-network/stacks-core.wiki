@@ -62,3 +62,22 @@ total 60568
 ```
 
 To bootstrap, you simply copy all of these files to your Blockstore node's working directory (e.g. `~/.blockstore`), and start Blockstore.
+
+# Where to get a Trustworthy Consensus Hash
+
+Ultimately, you need to ask someone you trust to give it to you.  Here's a sample output of `blockstore-cli getinfo`, obtained from a full node:
+
+```
+$ ./blockstore-cli getinfo
+[
+    {
+        "bitcoind_blocks": 383418,
+        "last_block": 383412,
+        "blockstore_version": "0.05.1",
+        "consensus": "5ef79a49b51a4215faa947219eb288bb",
+        "testset": "False"
+    }
+]
+```
+
+The `last_block` field is the last block processed, and the `consensus` field is the consensus hash for that block.
