@@ -5,7 +5,7 @@
    * [[Fast Bootstrapping]]
    * [[Usage]]
 * How To...
-   * [[Update a Profile]]
+   * [[Update a Name]]
    * [[Transfer a Name]]
    * [[Revoke a Name]]
 * Troubleshooting
