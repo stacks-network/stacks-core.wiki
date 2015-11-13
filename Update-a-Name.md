@@ -1,8 +1,8 @@
-This page shows how to update a profile.  You will need to have installed [blockstore-client](https://github.com/blockstack/blockstore-client) first, and you'll need access to a running Blockstore node that you trust.
+This page shows how to associate new data with your name.  You will need to have installed [blockstore-client](https://github.com/blockstack/blockstore-client) first, and you'll need access to a running Blockstore node that you trust.
 
 # Requirements
 
-To update your profile with `blockstore-cli`, you will need:
+To update your name with `blockstore-cli`, you will need:
 
 * your private key
 * your new profile information, as a JSON document
