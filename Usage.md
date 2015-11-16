@@ -109,71 +109,69 @@ The following command will return the information Blockstore found from the bloc
 
 ```
 $ blockstore-cli get_name_blockchain_record judecn.id
-[
-    {
-        "address": "16EMaNw3pkn3v6f2BgnSSs53zAKH4Q8YJg",
-        "block_number": 373622,
-        "first_registered": 373622,
-        "history": {
-            "373622": [
-                {
-                    "address": "16firc3qZU97D1pWkyL6ZYwPX5UVnWc82V",
-                    "fee": 38500,
-                    "history_snapshot": true,
-                    "importer": "76a9143e2b5fdd12db7580fb4d3434b31d4fe9124bd9f088ac",
-                    "importer_address": "16firc3qZU97D1pWkyL6ZYwPX5UVnWc82V",
-                    "name": "judecn.id",
-                    "opcode": "NAME_IMPORT",
-                    "recipient": "76a914caee018147f2d5ff32ca3b2ef35c17755bce440e88ac",
-                    "recipient_address": "1KVzcgurJmTr4Cr44h6raEVtoGhm7ZZxzm",
-                    "sender": "76a9143e2b5fdd12db7580fb4d3434b31d4fe9124bd9f088ac",
-                    "sender_pubkey": "0411d88aa37a0eea476a5b63ca4b1cd392ded830865824c27dacef6bde9f9bc53fa13a0926533ef4d20397207e212c2086cbe13db5470fd29616abd35326d33090",
-                    "txid": "c698ac4b4a61c90b2c93dababde867dea359f971e2efcf415c37c9a4d9c4f312",
-                    "value_hash": "dbbdedc2b81d875403cc76486625a19f1e3b3c6f",
-                    "vtxindex": 63
-                }
-            ],
-            "374075": [
-                {
-                    "address": "1KVzcgurJmTr4Cr44h6raEVtoGhm7ZZxzm",
-                    "importer": "76a9143e2b5fdd12db7580fb4d3434b31d4fe9124bd9f088ac",
-                    "importer_address": "16firc3qZU97D1pWkyL6ZYwPX5UVnWc82V",
-                    "sender": "76a914caee018147f2d5ff32ca3b2ef35c17755bce440e88ac",
-                    "sender_pubkey": "0411d88aa37a0eea476a5b63ca4b1cd392ded830865824c27dacef6bde9f9bc53fa13a0926533ef4d20397207e212c2086cbe13db5470fd29616abd35326d33090",
-                    "txid": "c698ac4b4a61c90b2c93dababde867dea359f971e2efcf415c37c9a4d9c4f312",
-                    "value_hash": "dbbdedc2b81d875403cc76486625a19f1e3b3c6f",
-                    "vtxindex": "63"
-                }
-            ],
-            "383270": [
-                {
-                    "address": "1KVzcgurJmTr4Cr44h6raEVtoGhm7ZZxzm",
-                    "importer": "76a9143e2b5fdd12db7580fb4d3434b31d4fe9124bd9f088ac",
-                    "importer_address": "16firc3qZU97D1pWkyL6ZYwPX5UVnWc82V",
-                    "sender": "76a914caee018147f2d5ff32ca3b2ef35c17755bce440e88ac",
-                    "sender_pubkey": "0411d88aa37a0eea476a5b63ca4b1cd392ded830865824c27dacef6bde9f9bc53fa13a0926533ef4d20397207e212c2086cbe13db5470fd29616abd35326d33090",
-                    "txid": "7cfdfcf0c0abac9641ed5e253e7ba2b3ddabbc0b15302a4fc138519dd028d3ea",
-                    "value_hash": "dbbdedc2b81d875403cc76486625a19f1e3b3c6f",
-                    "vtxindex": 234
-                }
-            ]
-        },
-        "importer": "76a9143e2b5fdd12db7580fb4d3434b31d4fe9124bd9f088ac",
-        "importer_address": "16firc3qZU97D1pWkyL6ZYwPX5UVnWc82V",
-        "last_renewed": 373622,
-        "name": "judecn.id",
-        "op": ";",
-        "op_fee": 100000.0,
-        "opcode": "NAME_IMPORT",
-        "preorder_block_number": 373622,
-        "revoked": false,
-        "sender": "76a914395f3643cea07ec4eec73b4d9a973dcce56b9bf188ac",
-        "sender_pubkey": "0411d88aa37a0eea476a5b63ca4b1cd392ded830865824c27dacef6bde9f9bc53fa13a0926533ef4d20397207e212c2086cbe13db5470fd29616abd35326d33090",
-        "txid": "1510e1582f48c7ea1c57156e6ac5ae0d2c0960cfb4d17db0860e140f6900beed",
-        "value_hash": "dbbdedc2b81d875403cc76486625a19f1e3b3c6f",
-        "vtxindex": 108
-    }
-]
+{
+    "address": "16EMaNw3pkn3v6f2BgnSSs53zAKH4Q8YJg",
+    "block_number": 373622,
+    "first_registered": 373622,
+    "history": {
+        "373622": [
+            {
+                "address": "16firc3qZU97D1pWkyL6ZYwPX5UVnWc82V",
+                "fee": 38500,
+                "history_snapshot": true,
+                "importer": "76a9143e2b5fdd12db7580fb4d3434b31d4fe9124bd9f088ac",
+                "importer_address": "16firc3qZU97D1pWkyL6ZYwPX5UVnWc82V",
+                "name": "judecn.id",
+                "opcode": "NAME_IMPORT",
+                "recipient": "76a914caee018147f2d5ff32ca3b2ef35c17755bce440e88ac",
+                "recipient_address": "1KVzcgurJmTr4Cr44h6raEVtoGhm7ZZxzm",
+                "sender": "76a9143e2b5fdd12db7580fb4d3434b31d4fe9124bd9f088ac",
+                "sender_pubkey": "0411d88aa37a0eea476a5b63ca4b1cd392ded830865824c27dacef6bde9f9bc53fa13a0926533ef4d20397207e212c2086cbe13db5470fd29616abd35326d33090",
+                "txid": "c698ac4b4a61c90b2c93dababde867dea359f971e2efcf415c37c9a4d9c4f312",
+                "value_hash": "dbbdedc2b81d875403cc76486625a19f1e3b3c6f",
+                "vtxindex": 63
+            }
+        ],
+        "374075": [
+            {
+                "address": "1KVzcgurJmTr4Cr44h6raEVtoGhm7ZZxzm",
+                "importer": "76a9143e2b5fdd12db7580fb4d3434b31d4fe9124bd9f088ac",
+                "importer_address": "16firc3qZU97D1pWkyL6ZYwPX5UVnWc82V",
+                "sender": "76a914caee018147f2d5ff32ca3b2ef35c17755bce440e88ac",
+                "sender_pubkey": "0411d88aa37a0eea476a5b63ca4b1cd392ded830865824c27dacef6bde9f9bc53fa13a0926533ef4d20397207e212c2086cbe13db5470fd29616abd35326d33090",
+                "txid": "c698ac4b4a61c90b2c93dababde867dea359f971e2efcf415c37c9a4d9c4f312",
+                "value_hash": "dbbdedc2b81d875403cc76486625a19f1e3b3c6f",
+                "vtxindex": "63"
+            }
+        ],
+        "383270": [
+            {
+                "address": "1KVzcgurJmTr4Cr44h6raEVtoGhm7ZZxzm",
+                "importer": "76a9143e2b5fdd12db7580fb4d3434b31d4fe9124bd9f088ac",
+                "importer_address": "16firc3qZU97D1pWkyL6ZYwPX5UVnWc82V",
+                "sender": "76a914caee018147f2d5ff32ca3b2ef35c17755bce440e88ac",
+                "sender_pubkey": "0411d88aa37a0eea476a5b63ca4b1cd392ded830865824c27dacef6bde9f9bc53fa13a0926533ef4d20397207e212c2086cbe13db5470fd29616abd35326d33090",
+                "txid": "7cfdfcf0c0abac9641ed5e253e7ba2b3ddabbc0b15302a4fc138519dd028d3ea",
+                "value_hash": "dbbdedc2b81d875403cc76486625a19f1e3b3c6f",
+                "vtxindex": 234
+            }
+        ]
+    },
+    "importer": "76a9143e2b5fdd12db7580fb4d3434b31d4fe9124bd9f088ac",
+    "importer_address": "16firc3qZU97D1pWkyL6ZYwPX5UVnWc82V",
+    "last_renewed": 373622,
+    "name": "judecn.id",
+    "op": ";",
+    "op_fee": 100000.0,
+    "opcode": "NAME_IMPORT",
+    "preorder_block_number": 373622,
+    "revoked": false,
+    "sender": "76a914395f3643cea07ec4eec73b4d9a973dcce56b9bf188ac",
+    "sender_pubkey": "0411d88aa37a0eea476a5b63ca4b1cd392ded830865824c27dacef6bde9f9bc53fa13a0926533ef4d20397207e212c2086cbe13db5470fd29616abd35326d33090",
+    "txid": "1510e1582f48c7ea1c57156e6ac5ae0d2c0960cfb4d17db0860e140f6900beed",
+    "value_hash": "dbbdedc2b81d875403cc76486625a19f1e3b3c6f",
+    "vtxindex": 108
+}
 ```
 
 The above record contains the current set of information Blockstore extracted from the blockchain pertaining to name `judecn.id`. The individual fields are described as follows:
