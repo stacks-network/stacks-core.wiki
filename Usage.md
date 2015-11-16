@@ -201,22 +201,62 @@ Looking up the DHT-hosted data for a name is done with the `lookup` command.  Th
 $ blockstore-cli lookup <name>
 ```
 
-This command returns all of the information used to construct the name's profile.  The data is pulled from the DHT, or from the storage provider(s) designated by `blockstore-cli`.
+This command returns all of the information used to construct the name's profile.  The data is pulled from the DHT, or from the storage provider(s) designated by `blockstore-cli`.  In particular, the following fields will be present:
+
+* `address`: the user's Bitcoin address
+* `consensus_hash`: if the user preordered the name (i.e. it was not imported into the namespace), then this is the consensus hash at the time of the import.  **Note:** It is *not* guaranteed to be the consensus hash of the block number in which the name was preordered, but it *is* guaranteed to be the consensus hash of one of the +/- 24 blocks around the preorder block number.
+* `serial_number`: globally unique ID of the name, constructed from a block number and the transaction's index within the block.  The block number is either the preorder block number (if the name was preordered), or the first block number at which the name was imported into the namespace.
+* `zone_file`: the DHT-hosted data associated with the name.
 
 ***Example***
 
-The following command will return the information in the Blockstore DHT for the name `judecn.id`.  The information is **guaranteed by the blockchain to be authentic** because it must have a hash that matches the `value_hash`, and the `value_hash` was signed by `judecn.id`'s private key and was propagated to the longest blockchain fork.
+The following command will return the information in the Blockstore DHT for the name `judecn.id`.  The information is **guaranteed by the blockchain to be authentic** because it must have a hash that matches the `value_hash`, and the `value_hash` was signed by `judecn.id`'s private key and was propagated to the longest blockchain fork.  Note that `judecn.id` was imported, not preordered.
 
 ```
 $ blockstore-cli lookup judecn.id
-[
-    {
+{
+    "address": "16EMaNw3pkn3v6f2BgnSSs53zAKH4Q8YJg",
+    "consensus_hash": null,
+    "serial_number": "373622-63",
+    "zone_file": {
+        "avatar": {
+            "url": "https://s3.amazonaws.com/kd4/judecn"
+        },
+        "bio": "PhD student",
+        "bitcoin": {
+            "address": "17zf596xPvV8Z8ThbWHZHYQZEURSwebsKE"
+        },
+        "cover": {
+            "url": "https://s3.amazonaws.com/97p/gQZ.jpg"
+        },
+        "facebook": {
+            "proof": {
+                "url": "https://facebook.com/sunspider/posts/674912239245011"
+            },
+            "username": "sunspider"
+        },
+        "github": {
+            "proof": {
+                "url": "https://gist.github.com/jcnelson/70c02f80f8d4b0b8fc15"
+            },
+            "username": "jcnelson"
+        },
+        "location": {
+            "formatted": "Princeton University"
+        },
         "name": {
-            "formatted": "judecn"
-        }, 
-        "v": "2"
+            "formatted": "Jude Nelson"
+        },
+        "twitter": {
+            "proof": {
+                "url": "https://twitter.com/judecnelson/status/507374756291555328"
+            },
+            "username": "judecnelson"
+        },
+        "v": "0.2",
+        "website": "http://www.cs.princeton.edu/~jcnelson"
     }
-]
+}
 ```
 
 
