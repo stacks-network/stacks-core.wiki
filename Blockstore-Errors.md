@@ -28,4 +28,4 @@ The Python runtime environment is extremely well-tested, but some of us have enc
 * **Symptom:** Blockstore causes a segmentation fault, and you see some instances of `error: [Errno 32] Broken pipe` that follow.
   * **Diagnosis:** This is probably a bug in Python's `multiprocess` module or some library on which it depends.  The best advice we can give is to make sure you are running the latest version of Python 2 branch, and your OS is up-to-date.  The only solution here is to run `blockstored stop` to clean up, and then restart blockstore.
 * **Symptom:** Blockstore throws an exception that is not described in this document
-  * **Diagnosis:** There's a bug in Blockstore.  Please give us the stack trace, so we can fix it.
+  * **Diagnosis:** There's a bug in Blockstore.  Please post a copy of the exception [here](https://github.com/blockstack/blockstore/issues), so we can get back to you and fix it.
