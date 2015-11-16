@@ -8,7 +8,17 @@ Users use Blockstore to securely associate data with their names.  The data itse
 $ blockstore-cli lookup <name>
 ```
 
-Upon successful execution, the command will print out whatever data the user had associated with the name via the last name [update](https://github.com/blockstack/blockstore/wiki/Update-a-Name).  The data can be anything the user wants; *there is no guaranteed format*.
+Upon successful execution, the command will print out a JSON object with the following fields:
+
+* `address`: the base58-encoded hash of the name owner's public key (i.e. their Bitcoin address).
+* `creation`: this is a JSON object with the following fields:
+   * `consensus_hash`: This is the consensus hash for this name's import or preorder.  If the name was imported, the consensus hash comes from the namespace preorder transaction in the blockchain.  If the name was preordered, the consensus hash comes from the preorder transaction in the blockchain.
+   * `consensus_block_id`: This is the block number for the above consensus hash.
+   * `type`:  This is either "NAME_PREORDER" if the name was preordered, or "NAME_IMPORT" if the name was imported.  It indicates how to interpret the above consensus hash and block number.
+* `serial_number`: this is the globally-unique identifier for the name.
+* `zone_file`: this is the data associated with the name, fetched from the DHT.  The contents of this field are arbitrary, but it is usually a JSON document.
+
+If the name was since updated, it will also have a `modified` field in addition to the `creation` field.  The `modified` field contains the exact same structure, but with values reflecting the most recent update or transfer.
 
 On error, the command will print out a JSON object with an `error` field.
 
@@ -19,42 +29,51 @@ In this example, we look up the data associated with the name `judecn.id`.  The 
 ```
 $ blockstore-cli lookup judecn.id         
 {
-    "avatar": {
-        "url": "https://s3.amazonaws.com/kd4/judecn"
+    "address": "16EMaNw3pkn3v6f2BgnSSs53zAKH4Q8YJg",
+    "creation": {
+        "consensus_block_id": 373600,
+        "consensus_hash": "17ac43c1d8549c3181b200f1bf97eb7d",
+        "type": "NAME_IMPORT"
     },
-    "bio": "PhD student",
-    "bitcoin": {
-        "address": "17zf596xPvV8Z8ThbWHZHYQZEURSwebsKE"
-    },
-    "cover": {
-        "url": "https://s3.amazonaws.com/97p/gQZ.jpg"
-    },
-    "facebook": {
-        "proof": {
-            "url": "https://facebook.com/sunspider/posts/674912239245011"
+    "serial_number": "373622-63",
+    "zone_file": {
+        "avatar": {
+            "url": "https://s3.amazonaws.com/kd4/judecn"
         },
-        "username": "sunspider"
-    },
-    "github": {
-        "proof": {
-            "url": "https://gist.github.com/jcnelson/70c02f80f8d4b0b8fc15"
+        "bio": "PhD student",
+        "bitcoin": {
+            "address": "17zf596xPvV8Z8ThbWHZHYQZEURSwebsKE"
         },
-        "username": "jcnelson"
-    },
-    "location": {
-        "formatted": "Princeton University"
-    },
-    "name": {
-        "formatted": "Jude Nelson"
-    },
-    "twitter": {
-        "proof": {
-            "url": "https://twitter.com/judecnelson/status/507374756291555328"
+        "cover": {
+            "url": "https://s3.amazonaws.com/97p/gQZ.jpg"
         },
-        "username": "judecnelson"
-    },
-    "v": "0.2",
-    "website": "http://www.cs.princeton.edu/~jcnelson"
+        "facebook": {
+            "proof": {
+                "url": "https://facebook.com/sunspider/posts/674912239245011"
+            },
+            "username": "sunspider"
+        },
+        "github": {
+            "proof": {
+                "url": "https://gist.github.com/jcnelson/70c02f80f8d4b0b8fc15"
+            },
+            "username": "jcnelson"
+        },
+        "location": {
+            "formatted": "Princeton University"
+        },
+        "name": {
+            "formatted": "Jude Nelson"
+        },
+        "twitter": {
+            "proof": {
+                "url": "https://twitter.com/judecnelson/status/507374756291555328"
+            },
+            "username": "judecnelson"
+        },
+        "v": "0.2",
+        "website": "http://www.cs.princeton.edu/~jcnelson"
+    }
 }
 ```
 
