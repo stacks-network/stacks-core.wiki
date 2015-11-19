@@ -20,8 +20,6 @@ This command will succeed only if the namespace is ready.  More details on names
 
 **Name Preorders**
 
-**WARNING** The `id` namespace has not been opened up yet.  This means that attempts to create names will fail, and blockstore will reject any transactions it sees that try to register names.  We will issue the `NAMESPACE_READY` transaction as soon as we've finished running all of our tests.
-
 To preorder a name, a name owner needs *two* sets of key pairs:  one to preorder, and one to register.  The *second* key pair should be brand-new and known only to the name owner.  The second key pair's address does not need any Bitcoin, but the name owner will need to transfer some to it once it is necessary to update the name's profile.  The secrecy of the second key pair is important, because Blockstore uses its address as a cryptographic hash salt to blind would-be name squatters.  Once registered, the name will be controlled by the *second* key pair.
 
 The name owner pays for the name by preordering it using the *first* key pair, since only the name owner will be able to claim it.  The amount paid can be determined with the `get_name_cost` command:
@@ -60,8 +58,6 @@ Note that the address of `5KMKzs7grgyatKURCgxB7SgdeYu35poaEumJShLxPpLTBCrpy8o` i
 The result of the command will contain the transaction ID in Bitcoin, which the name owner can monitor to ensure that the rest of the Bitcoin network accepts the preorder transaction.  We advise the name owner to wait for six confirmations before the registering the name.
 
 **Name Registration**
-
-**WARNING** The `id` namespace has not been opened up yet.  This means that attempts to create names will fail, and blockstore will reject any transactions it sees that try to register names.  We will issue the `NAMESPACE_READY` transaction as soon as we've finished running all of our tests.
 
 The name owner should wait for at least six transaction confirmations to ensure that the preorder was accepted.  Once it has been accepted, the name owner must use the preorder key pair to register the name, and reveal the address of the new public key that will control it.
 
