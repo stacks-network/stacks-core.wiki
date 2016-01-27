@@ -20,5 +20,6 @@
 * [[Blockchain]]
 * [[Data Storage]]
 * [[Definitions]]
+* [[Releases]]
 * [[FAQ]]
 * [[Contributors]]
