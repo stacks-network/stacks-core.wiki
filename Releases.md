@@ -12,5 +12,6 @@ Any new release **must** satisfy the following stability tests:
 
 - [ ] Boot from blockstore's genesis block and match the consensus_hash of the current release for the latest block.
 - [ ] Pass all unit tests on new virtual environments.
+- [ ] Ensure the consensus hashes from the new version's unit test outputs match all consensus hashes from the old version's outputs.
 - [ ] Successfully builds the .deb package, released on packages.blockstack.org
 
