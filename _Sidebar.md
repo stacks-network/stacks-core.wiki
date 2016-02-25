@@ -13,7 +13,7 @@
 * In Depth
    * [[How SNV Works]]
 * Troubleshooting
-   * [[Blockstore Errors]]
+   * [[Blockstack Errors]]
    * [[Commands Don't Work]]
 * [[Design Decisions]]
 * [[Protocol Details]]
