@@ -15,11 +15,3 @@
 * Troubleshooting
    * [[Blockstack Errors]]
    * [[Commands Don't Work]]
-* [[Design Decisions]]
-* [[Protocol Details]]
-* [[Blockchain]]
-* [[Data Storage]]
-* [[Definitions]]
-* [[Releases]]
-* [[FAQ]]
-* [[Contributors]]
