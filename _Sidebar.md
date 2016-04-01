@@ -9,9 +9,6 @@
    * [[Update a Name]]
    * [[Transfer a Name]]
    * [[Revoke a Name]]
-   * [[Verify a Name (SNV)]]
-* In Depth
-   * [[How SNV Works]]
 * Troubleshooting
    * [[Blockstack Errors]]
    * [[Commands Don't Work]]
