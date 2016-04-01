@@ -1,1 +1,1 @@
-[View the Blockstack Documentation](https://blockstack.org/)
+[View the Blockstack Documentation at blockstack.org](https://blockstack.org/docs)
