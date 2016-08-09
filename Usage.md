@@ -1,3 +1,5 @@
+**Note: As of June 2016 and the 0.0.13 release, this documentation is outdated. We'll update it.**
+
 # Blockstack Advanced Usage
 
 This page provides an overview of how to use each blockstack command to control names and namespaces.  You will need to have installed [blockstack](https://github.com/blockstack/blockstack-client).
