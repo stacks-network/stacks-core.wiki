@@ -1,1 +1,1 @@
-## Blockstore Wiki
+## Blockstack Wiki
