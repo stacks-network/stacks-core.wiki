@@ -1,14 +1,1 @@
 ## Blockstore Wiki
-* [[Home]]
-* Getting Started
-   * [[Installation]]
-   * [[Fast Bootstrapping]]
-   * [[Usage]]
-* How To...
-   * [[Look up a Name]]
-   * [[Update a Name]]
-   * [[Transfer a Name]]
-   * [[Revoke a Name]]
-* Troubleshooting
-   * [[Blockstack Errors]]
-   * [[Commands Don't Work]]
