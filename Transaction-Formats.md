@@ -110,7 +110,7 @@ Op: `+`
     magic op  hash128(name.ns_id,consensus hash)  hash160(data)
 ```
 
-Note that `hash128(name.ns_id, consensus hash)` is the name concatenated to the hexadecimal string of the consensus hash (not the bytes corresponding to that hex string).
+Note that `hash128(name.ns_id, consensus hash)` is a hash over the name concatenated to the hexadecimal string of the consensus hash (not the bytes corresponding to that hex string).
 
 Inputs:
 * owner `scriptSig`
