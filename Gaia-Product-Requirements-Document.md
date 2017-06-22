@@ -1,0 +1,78 @@
+# Gaia: A Global Filesystem for Blockstack Applications
+
+Contact: Jude Nelson (@jcnelson)
+
+## Purpose 
+
+Gaia gives Blockstack applications persistent state, without requiring the developer to host any data.  Instead, the user connects their preferred storage providers to their profile, and Gaia's JS API allows the application code to read and write user-specific state to the user's storage provider via their Blockstack Core node.
+
+## Scope
+
+Gaia 
+
+## Stakeholder identification
+
+### Users
+
+### Developers
+
+## Product Requirements
+
+### Functional Requirements
+
+* Per-key sequential consistency with single writer.
+* If at least one data replica is fresh, then reads succeed.
+* Replication strategy based on durability and availability.
+
+### Usability Requirements
+
+### Technical Requirements
+
+The API resembles a hierarchical object store (filesystem-like).
+
+* `getFile(path, opts=null)`:  Loads the file pointed to by `path`.
+* `putFile(path, opts=null)`:  Stores the file to `path`.
+* `deleteFile(path, opts=null)`:  Deletes the file at `path`.
+* `mkdir(path, opts=null)`:  Makes a directory at `path`.
+* `listdir(path, opts=null)`:  Lists the contents of a directory at `path`.
+* `rmdir(path, opts=null)`:  Removes the directory at `path`.
+* `stat(path, opts=null)`:  Gets metadata about the file or directory at `path`.
+
+`opts` is a catch-all for options pertaining to the request.  Supported values will include:
+
+* `.blockchain_id`: the blockchain ID that owns the datastore.  For example, `getFile("/foo/bar", {"blockchain_id": "judecn.id"}` gets the file `/foo/bar` owned by `judecn.id` for this app.
+* `.readers`:  The list of blockchain IDs that will be allowed to read the file or directory (pertains to `mkdir()` and `putFile()`).  The file or directory will be encrypted such that only the readers can decrypt it.
+
+### Support Requirements
+
+* Need a `fsck`-like tool to repair corruption.
+* Need a `tune2fs`-like tool to migrate from legacy Gaia data storage formats to modern ones.
+
+### Interaction Requirements
+
+* Drivers, drivers, drivers!
+    * [Skeleton driver](https://github.com/blockstack/blockstack-core/blob/rc-0.14.2/blockstack_client/backend/drivers/_skel.py)
+    * [Request for drivers](https://github.com/blockstack/blockstack-core/issues/430)
+
+* Storage classification
+    * `read_private`: storage system will limit reads to the account holder (e.g. Sia, Storj)
+    * `write_private`: storage system will limit writes to the account holder (e.g. private S3 bucket)
+    * `read_public`: storage system allows anyone to read from account holder's data space (e.g. public Dropbox)
+    * `write_public`: storage system allows anyone to write to the account holder's data space
+    * `read_local`: storage system serves data to offline readers
+    * `write_local`: storage system stores data to locally-available locations.
+
+## Milestones
+
+* Javascript interface implementation
+* Single-reader/single-writer implementation
+* Single-reader/single-writer implementation with data encryption
+* Single-reader/single-writer implementation with data encryption and performance optimizations (caching, etc).
+* Key delegation file specification and implementations
+* Multi-reader/single-writer implementation
+* Multi-player/single-writer implementation, with data-hiding
+
+## Evaluation
+
+* Reads must be "fast" (comparable to loading data from a back-end server)
+* Writes must be "fast-ish" (possibly slower than uploading data, but not by more than 2-3x).
