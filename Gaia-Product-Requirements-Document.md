@@ -16,6 +16,8 @@ Gaia
 
 ### Developers
 
+* Targeting primarily JS developers for the moment.
+
 ## Product Requirements
 
 ### Functional Requirements
@@ -25,6 +27,26 @@ Gaia
 * Replication strategy based on durability and availability.
 
 ### Usability Requirements
+
+* `Promise`-oriented programming model, instead of e.g. an `errno`-oriented programming model.  Sample code snippit:
+```
+  function getLoginCount() {
+    return new Promise((resolve, reject) => {
+      blockstack.getFile('settings.json').then((data) => {
+        if (data === null) { data = "{}" }
+        var settings = JSON.parse(data)
+        settings.count = settings.count + 1
+        blockstack.putFile('settings.json', settings).then((success) => {
+          resolve(settings.count)
+        }).catch((error) => {
+          reject('Failed to update "settings.json"')
+        })
+      }).catch((error) => {
+        reject('Failed to get "settings.json"')
+      })
+    })
+  }
+```
 
 ### Technical Requirements
 
