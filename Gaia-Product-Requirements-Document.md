@@ -8,7 +8,17 @@ Gaia gives Blockstack applications persistent state, without requiring the devel
 
 ## Scope
 
-Gaia 
+This document describes the requirements for Gaia.  The main concerns are:
+
+* **Multi-user storage**:  Alice should be able to read files written by Bob in a shared application, and vice versa.
+
+* **Partial disclosure**:  Bob should be able to encrypt files to Alice, so that only Alice can read them.
+
+* **App anonymity**:  To an outside observer, it should not be obvious that Alice and Bob are using a specific application.
+
+Outside of the scope:
+
+* **Network-level anonymity**:  We are not interested in preventing an attacker from inferring which applications and data Alice and Bob read and write by watching network flows.  Use Tor or I2C for that.
 
 ## Stakeholder identification
 
@@ -25,6 +35,15 @@ Gaia
 * Per-key sequential consistency with single writer.
 * If at least one data replica is fresh, then reads succeed.
 * Replication strategy based on durability and availability.
+
+Partial failures:
+* A write succeeds if **all** replicas are updated.
+* A read succeeds if **at least one** replica is updated.
+* Writes are idempotent until they succeed.
+
+For example, if Alice replicates data to both S3 and Dropbox (on `mkdir` or `putFile`), and the replication to Dropbox fails, then her write fails.  She may retry the write until it succeeds.
+
+In the mean time, if Bob can access S3, then Bob sees the effects of Alice's write (a new directory; a new or updated file).
 
 ### Usability Requirements
 
@@ -88,11 +107,12 @@ The API resembles a hierarchical object store (filesystem-like).
 
 * Javascript interface implementation
 * Single-reader/single-writer implementation
-* Single-reader/single-writer implementation with data encryption
-* Single-reader/single-writer implementation with data encryption and performance optimizations (caching, etc).
+* Single-reader/single-writer with performance optimizations
 * Key delegation file specification and implementations
 * Multi-reader/single-writer implementation
-* Multi-player/single-writer implementation, with data-hiding
+* Multi-reader/single-write implementation with performance optimizations (caching, etc.)
+* Mingle-reader/single-writer implementation with data encryption and performance optimizations
+* Multi-player/single-writer implementation, with data encryption, performance optimizations, and data hiding
 
 ## Evaluation
 
