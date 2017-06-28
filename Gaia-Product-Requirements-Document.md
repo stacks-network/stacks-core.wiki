@@ -84,6 +84,16 @@ The API resembles a hierarchical object store (filesystem-like).
 * `.blockchain_id`: the blockchain ID that owns the datastore.  For example, `getFile("/foo/bar", {"blockchain_id": "judecn.id"}` gets the file `/foo/bar` owned by `judecn.id` for this app.
 * `.readers`:  The list of blockchain IDs that will be allowed to read the file or directory (pertains to `mkdir()` and `putFile()`).  The file or directory will be encrypted such that only the readers can decrypt it.
 
+#### Datastore Resolution
+
+Blockchain IDs are linked to a new data structure called a [delegation file](https://github.com/blockstack/blockstack-browser/blob/master/docs/key-delegation.md).  This file encapsulates the profile and the list of app-specific keys.
+
+The resolution process is `blockchain_id -> zonefile -> token_file -> app_keys`.
+
+The authentication process is `blockchain_id -> pubkey_hash -> zonefile -> delegation_file (auth'ed with pubkey_hash) -> token_file (auth'ed with signing key in delegation file) -> app_keys (auth'ed with device-specific delegated key)`.
+
+Once we have the 
+
 ### Support Requirements
 
 * Need a `fsck`-like tool to repair corruption.
@@ -108,11 +118,12 @@ The API resembles a hierarchical object store (filesystem-like).
 * Javascript interface implementation
 * Single-reader/single-writer implementation
 * Single-reader/single-writer with performance optimizations
-* Key delegation file specification and implementations
+* Key delegation file specification, implementation, and resolution
 * Multi-reader/single-writer implementation
-* Multi-reader/single-write implementation with performance optimizations (caching, etc.)
-* Mingle-reader/single-writer implementation with data encryption and performance optimizations
-* Multi-player/single-writer implementation, with data encryption, performance optimizations, and data hiding
+* Multi-reader/single-writer implementation across multiple per-user devices
+* Multi-reader/single-write implementation across multiple per-user devices with performance optimizations (caching, etc.)
+* Mingle-reader/single-writer implementation across multiple per-user devices with data encryption and performance optimizations
+* Multi-player/single-writer implementation across multiple per-user devices with data encryption, performance optimizations, and data hiding
 
 ## Evaluation
 
