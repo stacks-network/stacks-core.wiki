@@ -86,13 +86,15 @@ The API resembles a hierarchical object store (filesystem-like).
 
 #### Datastore Resolution
 
-Blockchain IDs are linked to a new data structure called a [delegation file](https://github.com/blockstack/blockstack-browser/blob/master/docs/key-delegation.md).  This file encapsulates the profile and the list of app-specific keys.
+Blockchain IDs are linked to a new data structure called a [token file](https://github.com/blockstack/blockstack-browser/blob/master/docs/key-delegation.md).  This file encapsulates the profile and the list of app-specific keys.
 
 The resolution process is `blockchain_id -> zonefile -> token_file -> app_keys`.
 
 The authentication process is `blockchain_id -> pubkey_hash -> zonefile -> delegation_file (auth'ed with pubkey_hash) -> token_file (auth'ed with signing key in delegation file) -> app_keys (auth'ed with device-specific delegated key)`.
 
-Once we have the 
+The keys used to sign app-specific data are described [here](https://github.com/blockstack/blockstack-browser/issues/330).
+
+Once Alice has the public keys for Bob's devices for the specific application, she can read his files.
 
 ### Support Requirements
 
