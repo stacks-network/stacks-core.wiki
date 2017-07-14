@@ -1,4 +1,4 @@
-# Gaia: A Global Filesystem for Blockstack Applications
+# Gaia: A Global Storage System for Blockstack Applications
 
 Contact: Jude Nelson (@jcnelson)
 
@@ -68,6 +68,7 @@ In the mean time, if Bob can access S3, then Bob sees the effects of Alice's wri
 ```
 
 ### Technical Requirements
+**Open question: key/value store or hierarchical object store?  I'm in favor of the former, since the implementation is simpler and failure modes are easier to reason about.**
 
 The API resembles a hierarchical object store (filesystem-like).
 
