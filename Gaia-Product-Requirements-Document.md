@@ -67,6 +67,8 @@ In the mean time, if Bob can access S3, then Bob sees the effects of Alice's wri
   }
 ```
 
+In addition, 3rd party Javascript libraries sometimes expect to request raw data from URLs.  `getFile()` in particular ought to be interchangeable with an `HTTP GET` request that includes the file an application names.  To facilitate this, we'll have a `getFileURL()` method that will translate the arguments to `getFile()` into the URL that will be sent.
+
 ### Technical Requirements
 **Open question: key/value store or hierarchical object store?  I'm in favor of the former, since the implementation is simpler and failure modes are easier to reason about.**
 
@@ -99,6 +101,7 @@ Once Alice has the public keys for Bob's devices for the specific application, s
 
 ### Support Requirements
 
+* Need a generic explorer tool 
 * Need a `fsck`-like tool to repair corruption.
 * Need a `tune2fs`-like tool to migrate from legacy Gaia data storage formats to modern ones.
 
