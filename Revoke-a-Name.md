@@ -1,1 +1,0 @@
-[View the Blockstack Documentation at blockstack.org](https://blockstack.org/docs)
