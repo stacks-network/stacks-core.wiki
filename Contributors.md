@@ -1,1 +1,0 @@
-[View the Contributors](https://github.com/blockstack/blockstack)
