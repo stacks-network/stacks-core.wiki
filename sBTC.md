@@ -1,7 +1,10 @@
 ### GitHub Project
 https://github.com/stacks-network/stacks-blockchain/projects/14
 
-### Event Calendar
+### Eng Meetings Notes
+https://docs.google.com/document/d/1m4ROTYvgZhTJxbMY7NaI8N2sk5chbEm9SWEIE_Ewuy0/edit#
+
+### Eng Meetings Calendar
 [Public Calendar](https://calendar.google.com/calendar/embed?src=c_9946f913d643990e33277995a29f94f2fa2b8e41788ee92953720f10b55f7ca9%40group.calendar.google.com&ctz=America%2FChicago)
 
 [Add Calendar to your Google Account](https://calendar.google.com/calendar/u/0?cid=Y185OTQ2ZjkxM2Q2NDM5OTBlMzMyNzc5OTVhMjlmOTRmMmZhMmI4ZTQxNzg4ZWU5Mjk1MzcyMGYxMGI1NWY3Y2E5QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20)
