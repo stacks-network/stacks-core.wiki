@@ -3,5 +3,5 @@
 | Name  | GitHub Username | Discord Username | Company | Areas of Interest
 | Igor Sylvester  | igorsyl  | igor#8888 | Trust Machines | sBTC
 | Jesse Wiley | wileyj | jw#4439 | Stacks Foundation | All 
-|  |  |  |  | 
+| Brice Dobry | obycode | Brice#8722 | Hiro | All, esp. Clarity
 
