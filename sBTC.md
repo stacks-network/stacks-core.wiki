@@ -11,3 +11,6 @@ https://docs.google.com/document/d/1m4ROTYvgZhTJxbMY7NaI8N2sk5chbEm9SWEIE_Ewuy0/
 
 ### Working Group Discussion
 https://github.com/stacks-network/stacks/discussions/469
+
+### Stacks Discord Public Channel for sBTC Development
+https://discord.com/channels/621759717756370964/1067528055540682843
