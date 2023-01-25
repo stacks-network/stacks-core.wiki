@@ -12,3 +12,4 @@
 | Brice Dobry | obycode | Brice#8722 | Hiro | All, esp. Clarity
 | Aaron Blankstein | kantai | Aaron B#1589 | Hiro | All, esp. Clarity
 | Scott A | fpbgg | scottarc#3811 | Hiro | Security, correctness
+| Jeff Bencin | jbencin |  | Hiro | All
