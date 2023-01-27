@@ -3,7 +3,7 @@
 | Name  | GitHub Username | Discord Username | Company | Areas of Interest
 |-------|-----------------|------------------|---------|------------------
 | Igor Sylvester  | igorsyl  | igor#8888 | Trust Machines | sBTC
-| Mårten Blankfors | netrome | mårten#2709 | Trust Machines | sBTC
+| Mårten Blankfors | netrome | mårten#2709 | Trust Machines | sBTC, code quality
 | Don Park | donpdonp | donpdonp#1984 | Trust Machines | Stacks, sBTC
 | Sergey Shandar | sergey-shandar | fjs#4368 | Trust Machines | programming languages, decentralized systems 
 | Jude Nelson | jcnelson | jude#7014 | Stacks Foundation | All
