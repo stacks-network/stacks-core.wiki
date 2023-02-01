@@ -1,5 +1,3 @@
-# Development Process: Norms and Best Practices
-
 **Background**: See [this discussion](https://github.com/stacks-network/stacks-blockchain/discussions/3542) for more context. This page is a first attempt at capturing development norms and best-practices for Stacks blockchain developers, based on input from past and current contributors.
 
 ## Task Scoping
