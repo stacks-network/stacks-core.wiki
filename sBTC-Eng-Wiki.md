@@ -18,6 +18,6 @@ _Join us, and let's build the future of Bitcoin together!_
 
 - Reach out to us over in the [#stacks-core-devs-sbtc ](https://discord.com/channels/621759717756370964/1067528055540682843) Stacks Discord Channel.
 
-- Study how the sBTC Working Group came to life in the [sBTC Working Group GitHub Discussion](https://github.com/stacks-network/stacks/discussions/469).
+- Study how the sBTC Working Group came to life in the [sBTC Working Group](https://github.com/stacks-network/stacks/discussions/469) GitHub Discussion.
 
 - And, last but not least, meet the fantastic [Stacks Core Developers](https://github.com/stacks-network/stacks-blockchain/wiki/Stacks-Developer-Roster) who work hard at shipping you the Stacks Blockchain.
