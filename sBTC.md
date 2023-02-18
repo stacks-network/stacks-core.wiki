@@ -1,5 +1,4 @@
-### GitHub Project
-https://github.com/orgs/Trust-Machines/projects/5
+### [GitHub Project](https://github.com/orgs/Trust-Machines/projects/5)
 
 ### sBTC Eng Workgroup Meeting Notes
 https://docs.google.com/document/d/1m4ROTYvgZhTJxbMY7NaI8N2sk5chbEm9SWEIE_Ewuy0/edit#
