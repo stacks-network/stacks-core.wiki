@@ -20,4 +20,4 @@ _Join us, and let's build the future of Bitcoin together!_
 
 - Study how the sBTC Working Group came to life in the [sBTC Working Group GitHub Discussion](https://github.com/stacks-network/stacks/discussions/469).
 
-- And, last but not least, meet the fantastic [Stacks Core Developers](Stacks Developer Roster](https://github.com/stacks-network/stacks-blockchain/wiki/Stacks-Developer-Roster) who work hard at shipping you the Stacks Blockchain.
+- And, last but not least, meet the fantastic [Stacks Core Developers](https://github.com/stacks-network/stacks-blockchain/wiki/Stacks-Developer-Roster) who work hard at shipping you the Stacks Blockchain.
