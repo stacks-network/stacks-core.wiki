@@ -1,12 +1,12 @@
-Welcome to the one and only sBTC Eng Wiki!
+_Welcome to the one and only sBTC Eng Wiki!_
 
-Thank you for being so interested in our project!
+_Thank you for being so interested in our project!_
 
-We welcome you to join us in our open eng meetings over Zoom.
+_We welcome you to join us in our open eng meetings over Zoom._
 
-Join us, and let's build the future of Bitcoin together!
+_Join us, and let's build the future of Bitcoin together!_
 
--Igor, sBTC Tech Lead, Trust Machines
+_-Igor, sBTC Tech Lead, Trust Machines_
 
 ***
 
