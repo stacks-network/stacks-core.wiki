@@ -2,7 +2,7 @@ _Welcome to the one and only sBTC Eng Wiki!_
 
 _Thank you for being so interested in our project!_
 
-_We welcome you to join us in our open eng meetings over Zoom._
+_We welcome you to join us in our public eng meetings over Zoom._
 
 _Join us, and let's build the future of Bitcoin together!_
 
