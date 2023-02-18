@@ -6,7 +6,7 @@ _We welcome you to join us in our open eng meetings over Zoom._
 
 _Join us, and let's build the future of Bitcoin together!_
 
--Igor, sBTC Tech Lead, Trust Machines_
+Igor, sBTC Tech Lead, Trust Machines
 
 ***
 
