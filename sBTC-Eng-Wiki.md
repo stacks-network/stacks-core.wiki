@@ -1,4 +1,4 @@
-Welcome to the one and only sBTC Eng Resource Wiki!
+Welcome to the one and only sBTC Eng Wiki!
 
 Thank you for being so interested in our project!
 
