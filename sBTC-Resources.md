@@ -1,9 +1,14 @@
 Welcome to the one and only sBTC Eng Resource Wiki!
+
 Thank you for being so interested in our project!
+
 We welcome you to join us in our open eng meetings over Zoom.
+
 Let's build the future of Bitcoin together!
 
 -Igor, sBTC Tech Lead
+
+***
 
 [GitHub Project](https://github.com/orgs/Trust-Machines/projects/5)
 
