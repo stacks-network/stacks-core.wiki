@@ -16,7 +16,7 @@ _Join us, and let's build the future of Bitcoin together!_
 
 - Explore the [sBTC Eng Workgroup Public Google Calendar](https://calendar.google.com/calendar/embed?src=c_9946f913d643990e33277995a29f94f2fa2b8e41788ee92953720f10b55f7ca9%40group.calendar.google.com) ([Add to your Google Account](https://calendar.google.com/calendar/u/0?cid=Y185OTQ2ZjkxM2Q2NDM5OTBlMzMyNzc5OTVhMjlmOTRmMmZhMmI4ZTQxNzg4ZWU5Mjk1MzcyMGYxMGI1NWY3Y2E5QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20)) and join our eng meetings! They are lots of fun, and our group is friendly and inclusive!
 
-- Reach out to us over in the Stacks Discord Channel [#stacks-core-devs-sbtc ](https://discord.com/channels/621759717756370964/1067528055540682843)
+- Reach out to us over in the [#stacks-core-devs-sbtc ](https://discord.com/channels/621759717756370964/1067528055540682843) Stacks Discord Channel.
 
 - Study how the sBTC Working Group came to life in the [sBTC Working Group GitHub Discussion](https://github.com/stacks-network/stacks/discussions/469).
 
