@@ -8,19 +8,17 @@ This document describes some best practices on how to create and review PRs.  Th
 
 ## Reviewer Expectations
 
-The overall task of a reviewer is to create an **acceptance plan** for the submitter.  This is simply the list of things that the submitter _must_ do in order for the PR to be merged.  The acceptance plan should be coherent, cohesive, and complete enough that the reviewer will understand exactly what they need to do to make the PR worthy of merging, without further reviews.
+The overall task of a reviewer is to create an **acceptance plan** for the submitter.  This is simply the list of things that the submitter _must_ do in order for the PR to be merged.  The acceptance plan should be coherent, cohesive, succinct, and complete enough that the reviewer will understand exactly what they need to do to make the PR worthy of merging, without further reviews.
 
 That said, reviewers should **strive to complete the review in one round**.  Ideally, the reviewer provides enough detail to the submitter that the submitter can make all of the requested changes without further supervision.
 
-Reviewers should aim to **perform a reviewer in one sitting** whenever possible.  This enables a reviewer to time-box their review, and ensures that by the time they finish studying the code, they have a full, fresh understanding of what the PR does.  This, in turn, sets them up for success when writing up the acceptance plan.  It also enables reviewers to mark time for it on their calendars.
+Reviewers should aim to **perform a reviewer in one sitting** whenever possible.  This enables a reviewer to time-box their review, and ensures that by the time they finish studying the patch, they have a complete understanding of what the PR does in their head.  This, in turn, sets them up for success when writing up the acceptance plan.  It also enables reviewers to mark time for it on their calendars.
 
-Code reviews should be timely.  A PR review should begin no more than **2 business days** after the PR is submitted.  The `develop` and `next` branches in particular often change quickly, so letting a PR languish only creates more merge work for the submitter.
-
-If a review cannot be begun within 2 business days, then the reviewers should **tell the submitter when they can begin**.  This gives the reviewer the opportunity to keep working on the PR (if needed) or even withdraw and resubmit it.
+Code reviews should be timely.  A PR review should begin no more than **2 business days** after the PR is submitted.  The `develop` and `next` branches in particular often change quickly, so letting a PR languish only creates more merge work for the submitter.  If a review cannot be begun within 2 business days, then the reviewers should **tell the submitter when they can begin**.  This gives the reviewer the opportunity to keep working on the PR (if needed) or even withdraw and resubmit it.
 
 ## Submitter Expectations
 
-Everyone is busy all the time with a host of different tasks.  Consequently, a PR's size and scope should be constrained so that **a review can be written for it no more than 2 hours.**  This time block starts when the reviewer opens the diff, and ends when the reviewer hits the "submit review" button.  If it takes more than 2 hours, then the PR should be broken into multiple PRs unless the reviewers agree to spend more time on it.  A PR can be rejected if the reviewers believe they will need longer than this.
+Everyone is busy all the time with a host of different tasks.  Consequently, a PR's size and scope should be constrained so that **a review can be written for it no more than 2 hours.**  This time block starts when the reviewer opens the patch, and ends when the reviewer hits the "submit review" button.  If it takes more than 2 hours, then the PR should be broken into multiple PRs unless the reviewers agree to spend more time on it.  A PR can be rejected if the reviewers believe they will need longer than this.
 
 The size and scale of a PR depend on the reviewers' abilities to process the change.  Different reviewers and submitters have different levels of familiarity with the codebase.  Moreover, everyone has a different schedule -- sometimes, some people are more busy than others.  A successful PR submitter **takes the reviewers' familiarity and availability into account** when crafting the PR, even going to far as to ask in advance if a particular person could be available for review.
 
@@ -33,6 +31,7 @@ A PR submission's text should answer the following questions for reviewers:
 * Why is this the best solution?  What alternatives were considered, and why are they worse?
 * What do reviewers need to be familiar with in order to provide useful feedback?
 * What issue(s) are addressed by this PR?
+* What are some hints to understanding some of the more intricate or clever parts of the PR?
 
 In addition, the PR submission should answer the prompts of the Github template we use for PRs.
 
@@ -43,15 +42,15 @@ The code itself should adhere to the following guidelines, which both submitters
 * Each file must have a copyright statement.
 * Any new non-test modules should have module-level documentation explaining what the module does, and how it fits into the blockchain as a whole.
 * Any new files must have some top-of-file documentation that describes what the contained code does, and how it fits into the overall module.
-* Each public function, struct, and trait should have a Rustdoc comment block describing the API contract it offers.  This goes for private structs and traits as well.
-* Each _non-trivial_ private function should likewise have a Rustdoc comment block.  Trivial ones that are self-explanatory, like getters and setters, do not need documentation.
-* Each struct member must have a Rustdoc comment string indicating what it does, and how it is used.  This can be as little as a one-liner, as long as the relevant information is communicated.
+* Each public function, struct, enum, and trait should have a Rustdoc comment block describing the API contract it offers.  This goes for private structs and traits as well.
+* Each _non-trivial_ private function should likewise have a Rustdoc comment block.  Trivial ones that are self-explanatory, like getters and setters, do not need documentation.  If you are unsure if your function needs a docstring, err on the side of documenting it.
+* Each struct and enum member must have a Rustdoc comment string indicating what it does, and how it is used.  This can be as little as a one-liner, as long as the relevant information is communicated.
 
 ### Factoring
 
-* Public struct and trait definitions go into the `mod.rs` file.  Private traits and structs can go anywhere.
+* Public struct, enum, and trait definitions go into the `mod.rs` file.  Private structs, enums, and traits can go anywhere.
 
-* Each non-`mod.rs` file represents at most one subsystem.  It may include multiple struct implementations and trait implementations.  The filename should succinctly identify the subsystem.
+* Each non-`mod.rs` file implements at most one subsystem.  It may include multiple struct implementations and trait implementations.  The filename should succinctly identify the subsystem, and the file-level documentation must succinctly describe it and how it relates to other subsystems it interacts with.
 
 * Directories represent collections of related but distinct subsystems.
 
@@ -59,7 +58,7 @@ The code itself should adhere to the following guidelines, which both submitters
 
 ### Refactoring
 
-* Any PR that does a large-scale refactoring (i.e. spanning multiple large subsystems) must be in its own PR.  Refactoring often adds line noise that obscures the new functional changes that the PR proposes.  Small-scale refactorings are permitted to ship with functional changes.
+* Any PR that does a large-scale refactoring (i.e. spanning multiple subsystems) must be in its own PR.  Refactoring often adds line noise that obscures the new functional changes that the PR proposes.  Small-scale refactorings are permitted to ship with functional changes.
 
 * Refactoring PRs can generally be bigger, because they are easier to review.  However, **large refactorings that affect functional behavior of the system should be discussed first** before carried out.  This is because it is imperative that they do not stay open for very long (to keep the submitter's maintenance burden low), but nevertheless reviewing them must still take at most 2 hours.  Discussing them first front-loads part of the review process.
 
@@ -67,11 +66,37 @@ The code itself should adhere to the following guidelines, which both submitters
 
 * If at all possible, the database schema should be preserved.  Exceptions can be made on a case-by-case basis.  The reason for this is that it's a big ask for people to re-sync nodes from genesis when they upgrade to a new point release.
 
-* Any changes to a database schema must also ship with schema migration logic, as well as _test coverage_ for it.
+* Any changes to a database schema must also ship with a new schema version and new schema migration logic, as well as _test coverage_ for it.
 
-* The submitter must verify that any new database queries are indexed.  Table scans are not permitted if they can be avoided (and they almost always can be).
+* The submitter must verify that any new database columns are indexed, as relevant to the queries performed on them.  Table scans are not permitted if they can be avoided (and they almost always can be).  You can find table scans manually by setting the environment variable `BLOCKSTACK_DB_TRACE` when running your tests (this will cause every query executed to be preceded by the output of `EXPLAIN QUERY PLAN` on it).
 
 * Database changes cannot be consensus-critical unless part of a hard fork (see below).
+
+### Error Handling
+
+* Each subsystem must have its own `Error` type.  Error types of aggregate subsystems are encouraged to both wrap their constituent subsystems' `Error` types in their own `Error` types, as well as provide conversions from them via a `From` trait implementation.
+
+* Functions that act on externally-submitted data **must never panic**.  This includes code that acts on incoming network messages, blockchain data, and burnchain (Bitcoin) data.
+
+* Runtime panics should be used sparingly.  Generally speaking, a runtime panic is only appropriate if there is no reasonable way to recover from the error condition.  For example, this includes (but is not limited to) disk I/O errors, database corruption, and unreachable code.
+
+* If a runtime panic is desired, it **must have an appropriate error message**.
+
+### Logging
+
+* Log messages should be informative and context-free as possible.  They are used mainly to help us identify and diagnose problems.  They are _not_ used to help you verify that your code works; that's the job of a unit test.
+
+* **DO NOT USE println!() OR eprintln!()**.  Instead, use the logging macros (`test_debug!()`, `trace!()`, `debug!()`, `info!()`, `warn!()`, `error!()`).
+
+* Use structured logging whenever you find yourself logging data with a format string.
+
+* Use `trace!()` and `test_debug!()` liberally.  It only runs in tests.
+
+* Use `debug!()` for information that is relevant for diagnosing problems at runtime.  This is off by default, but can be turned on with the `BLOCKSTACK_DEBUG` environment variable.
+
+* Use `info!()` sparingly.
+
+* Use `warn!()` or `error!()` only when there really is a problem.
 
 ### Consensus-Critical Code
 
@@ -83,7 +108,8 @@ A **consensus-critical change** is a change that affects how the Stacks blockcha
 
 A non-exhaustive list of examples of consensus-critical changes include:
 
-* Changing block, microblock, or transaction wire formats
+* Adding or changing block, microblock, or transaction wire formats
+* Changing the criteria under which a burnchain operation will be accepted by the node
 * Changing the data that gets stored to a MARF key/value pair in the Clarity or Stacks chainstate MARFs
 * Changing the order in which data gets stored in the above
 * Adding, changing, or removing Clarity functions
@@ -92,10 +118,12 @@ A non-exhaustive list of examples of consensus-critical changes include:
 
 ### Testing
 
-* Tests should focus on the business logic with mocked data.  To the greatest extent possible, each error path should be tested _in addition to_ the success path.  A submitter should expect to spend most of their test-writing time focusing on error paths; getting the success path to work is often much easier than the error paths.
+* Unit tests should focus on the business logic with mocked data.  To the greatest extent possible, each error path should be tested _in addition to_ the success path.  A submitter should expect to spend most of their test-writing time focusing on error paths; getting the success path to work is often much easier than the error paths.
 
-* Tests should verify that the I/O code paths work, but do so in a way that does not "clobber" other tests or prevent other tests from running in parallel (if it can be avoided).
+* Unit tests should verify that the I/O code paths work, but do so in a way that does not "clobber" other tests or prevent other tests from running in parallel (if it can be avoided).  This means that unit tests should use their own directories for storing transient state (in `/tmp`), and should bind on ports that are not used anywhere else.
 
 * If randomness is needed, tests should use a seeded random number generator if possible.  This ensures that they will reliably pass in CI.
 
 * When testing a consensus-critical code path, the test coverage should verify that the new behavior is only possible within the epoch(s) in which the behavior is slated to activate.  Above all else, **backwards-compatibility is a hard requirement.**
+
+* Integration tests are necessary when the PR has a consumer-visible effect.  For example, changes to the RESTful API, event stream, and mining behavior all require integration tests.  In addition, every consensus-critical change needs an integration test to verify that the feature activates only when the hard fork activates.
