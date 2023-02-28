@@ -1,4 +1,4 @@
-## (Google Document for Review/Comments)[https://docs.google.com/document/d/1hsf1ED1s02LOFYGMMXWN-HEm_TODDpWpRxCg54nfYOg/edit#heading=h.6no4yqpk47rv]
+[Google Document for Review](https://docs.google.com/document/d/1hsf1ED1s02LOFYGMMXWN-HEm_TODDpWpRxCg54nfYOg/edit#heading=h.6no4yqpk47rv)
 
 ## Overview
 
