@@ -15,3 +15,4 @@
 | Scott A | [[https://github.com/fpbgg][fpbgg]] | scottarc#3811 | Hiro | Security, correctness
 | Jeff Bencin | [[https://github.com/jbencin][jbencin]] | jbencin#0737 | Hiro | All
 | Stjepan Golemac | [[https://github.com/stjepangolemac][stjepangolemac]] | stjepan#1659 | Trust Machines | sBTC
+| Jacinta Ferrant | [[https://github.com/jferrant][jferrant]] | Jacinta#2534 | Trust Machines | All the things!
