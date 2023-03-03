@@ -26,7 +26,7 @@ Everyone is busy all the time with a host of different tasks.  Consequently, a P
 
 The size and scale of a PR depend on the reviewers' abilities to process the change.  Different reviewers and submitters have different levels of familiarity with the codebase.  Moreover, everyone has a different schedule -- sometimes, some people are more busy than others.  A successful PR submitter **takes the reviewers' familiarity and availability into account** when crafting the PR, even going to far as to ask in advance if a particular person could be available for review.
 
-## Submission Guidelines
+## Submission Checklist
 
 A PR submission's text should **answer the following questions** for reviewers:
 
@@ -78,6 +78,26 @@ Within the source files, the following **code documentation** standards are expe
 * The submitter must verify that **any new database columns are indexed**, as relevant to the queries performed on them.  Table scans are not permitted if they can be avoided (and they almost always can be).  You can find table scans manually by setting the environment variable `BLOCKSTACK_DB_TRACE` when running your tests (this will cause every query executed to be preceded by the output of `EXPLAIN QUERY PLAN` on it).
 
 * Database changes **cannot be consensus-critical** unless part of a hard fork (see below).
+
+### Data Input
+
+* **Data from the network and from Bitcoin is untrusted.**  Code that ingests such data _cannot assume anything_ about its structure, and _must_ handle any possible byte sequence that can be submitted to the Stacks node.
+
+* **All inputs are space-bound.**  Every piece of code that ingests data must impose a maximum size on its byte representation.  Any inputs that exceed this size _must be discarded with as little processing as possible_.
+
+* **All inputs' deserializations are resource-bound.** Every piece of code that ingests data must impose a maximum amount of RAM and CPU required to decode it into a structured representation.  If the data does not decode with the allotted resources, then no further processing may be done and the data is discarded.
+
+* **All inputs are time-bound.**  Every piece of code that ingests data from the network must impose a maximum amount of time that ingestion can take.  If the data takes too long to arrive, then it must be discarded without any further processing.
+
+* **Data ingestion must not panic.**  Every piece of code that ingests data must gracefully handle errors.  Panicking failures are forbidden.
+
+### Block Processing
+
+This section is pertinent of flow control can reach any block-processing logic.
+
+* **Block-processing must be deterministic and well-ordered**, regardless of the order in which blocks or microblocks arrive.  In general, every node must be able to calculate the same Stacks chain tip, regardless of the order in which they receive the block data.
+
+* **Blocks and microblocks with a sortition should be stored, even if they are invalid.**  This is a safety measure to ensure that we never lose data.
 
 ### Error Handling
 
@@ -136,3 +156,5 @@ A non-exhaustive list of examples of consensus-critical changes include:
 * **Integration tests are necessary when the PR has a consumer-visible effect**.  For example, changes to the RESTful API, event stream, and mining behavior all require integration tests.
 
 * Every consensus-critical change needs an integration test to verify that the feature activates only when the hard fork activates.
+
+## Reviewer Checklist
