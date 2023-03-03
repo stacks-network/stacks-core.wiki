@@ -16,3 +16,4 @@
 | Jeff Bencin | [[https://github.com/jbencin][jbencin]] | jbencin#0737 | Hiro | All
 | Stjepan Golemac | [[https://github.com/stjepangolemac][stjepangolemac]] | stjepan#1659 | Trust Machines | sBTC
 | Jacinta Ferrant | [[https://github.com/jferrant][jferrant]] | Jacinta#2534 | Trust Machines | All the things!
+| José O | [[https://github.com/jo-tm][jo-tm]] | jose-tm#9184 | Trust Machines | Clarity, Security, Consensus
