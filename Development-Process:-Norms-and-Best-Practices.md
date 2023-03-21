@@ -5,6 +5,9 @@
 * Most tasks should be scoped such that they can be completed in 3-5 days. 
 * Larger tasks should be broken down into smaller chunks before work begins. Any exceptions to this should be documented in the task.
 
+## Repository Scope
+* Anything that doesn’t absolutely *need* to be in the stacks-blockchain should default to separate repos.
+
 ## Pull Requests
 
 * Well-scoped tasks should result in well-scoped PRs.
