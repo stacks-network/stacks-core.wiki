@@ -56,3 +56,15 @@ $ STACKS_LOG_JSON=1  stacks-node check-config --config follower.toml 2>&1 | jq .
   "file": "testnet/stacks-node/src/main.rs"
 }
 ```
+
+### Change timestamp format
+
+Set the `STACKS_LOG_FORMAT_TIME` environment variable to change the default timestamp formatting. Any valid [`strftime`](https://docs.rs/chrono/latest/chrono/format/strftime/index.html) is acceptable.
+
+Here's an example:
+```shell
+$ STACKS_LOG_FORMAT_TIME="%F:%T" ./target/debug/stacks-node start --config follower.toml
+# Note the timestamp format
+INFO [2023-06-02:14:10:12] [testnet/stacks-node/src/main.rs:82] [main] stacks-node 0.1.0 (chore/logs:a93c2867d+, debug build, macos [aarch64])
+INFO [2023-06-02:14:10:12] [testnet/stacks-node/src/main.rs:140] [main] Loading config at path follower.toml
+```
