@@ -19,7 +19,7 @@ Let's break down the components:
 
 ## Tips and Tricks
 
-### Logs go `stderr`
+### Logging to `stdout` instead of `stderr`
 
 The `stacks-node` binary output logs to `stderr` (vs. `stdout`). To easily capture / pipe / filter logs (e.g. using tools like `tee`), redirect `stderr` to `stdout`. In `bash`, this is accomplished with `2>&1`, like so: 
 
@@ -68,3 +68,10 @@ $ STACKS_LOG_FORMAT_TIME="%F:%T" ./target/debug/stacks-node start --config follo
 INFO [2023-06-02:14:10:12] [testnet/stacks-node/src/main.rs:82] [main] stacks-node 0.1.0 (chore/logs:a93c2867d+, debug build, macos [aarch64])
 INFO [2023-06-02:14:10:12] [testnet/stacks-node/src/main.rs:140] [main] Loading config at path follower.toml
 ```
+
+### Pretty-printed logs
+
+Set the environment variable `STACKS_LOG_PP=1` (`PP` for pretty-print) to enable pretty-printed logs. Note that this mode is not actively developed or tested, so YMMV. It uses a more human-readable timestamp format, colorized output etc. Here's a screenshot of what it looks like:
+
+<img width="1157" alt="Screenshot 2023-06-06 at 12 01 41 PM" src="https://github.com/stacks-network/stacks-blockchain/assets/15990/dd08e998-3b6f-4b94-9454-67d30f986cd7">
+
