@@ -8,6 +8,7 @@
 
 - Learn more about the Stacks blockchain and Subnets project
     - [Proof of Transfer](https://docs.stacks.co/docs/stacks-academy/proof-of-transfer)
+    - [Proof of Transfer Deep Dive](https://youtu.be/eKEknwVZX04)
     - Important SIPs (Stacks Proposals) that describe how the blockchain works
         - [SIP-001](https://github.com/stacksgov/sips/blob/main/sips/sip-001/sip-001-burn-election.md) - How block selection works
         - [SIP-002](https://github.com/stacksgov/sips/blob/main/sips/sip-002/sip-002-smart-contract-language.md) - Smart contracts
