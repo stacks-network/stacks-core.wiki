@@ -13,8 +13,8 @@
         - [SIP-001](https://github.com/stacksgov/sips/blob/main/sips/sip-001/sip-001-burn-election.md) - How block selection works
         - [SIP-002](https://github.com/stacksgov/sips/blob/main/sips/sip-002/sip-002-smart-contract-language.md) - Smart contracts
     - Blockchain deep-dive video
-        [Slides](https://docs.google.com/presentation/d/1H2ajLBI3f6XHWjZOok8J-TxkRTXOcl7E1bub0KvoMdQ/edit?usp=sharing)  
-        [Blockchain Deep Dive](https://file.notion.so/f/s/5216c78b-d6c7-452c-9fdb-c548113ffc8a/060122-session-recording.mp4?id=2836db7a-544a-4924-8879-0e039aaa9615&table=block&spaceId=b96eabf3-9c89-48c2-a695-c72135a68aaa&expirationTimestamp=1690588800000&signature=RxyzigiD6j8vNn9OmXG_7omojWwJtZWgGQgUfD-VHio&downloadName=Blockchain+Deep+Dive.mp4)
+        - [Slides](https://docs.google.com/presentation/d/1H2ajLBI3f6XHWjZOok8J-TxkRTXOcl7E1bub0KvoMdQ/edit?usp=sharing)  
+        - [Blockchain Deep Dive](https://file.notion.so/f/s/5216c78b-d6c7-452c-9fdb-c548113ffc8a/060122-session-recording.mp4?id=2836db7a-544a-4924-8879-0e039aaa9615&table=block&spaceId=b96eabf3-9c89-48c2-a695-c72135a68aaa&expirationTimestamp=1690588800000&signature=RxyzigiD6j8vNn9OmXG_7omojWwJtZWgGQgUfD-VHio&downloadName=Blockchain+Deep+Dive.mp4)
         
 
 ## Week 2
