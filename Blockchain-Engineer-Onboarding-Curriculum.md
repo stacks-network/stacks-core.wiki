@@ -1,11 +1,10 @@
 ## Week 1
 
+### Required Reading
+
 - [Bitcoin Whitepaper](https://bitcoin.org/bitcoin.pdf)
 - [Ethereum vs Blockstack Apps Forum Post](https://forum.stacks.org/t/ethereum-apps-vs-blockstack-apps/1483)
 - [Stacks Whitepaper DRAFT v0.1](https://gaia.blockstack.org/hub/1AxyPunHHAHiEffXWESKfbvmBpGQv138Fp/stacks.pdf)
-
-### Required Reading
-
 - Learn more about the Stacks blockchain and Subnets project
     - [Proof of Transfer](https://docs.stacks.co/docs/stacks-academy/proof-of-transfer)
     - [Proof of Transfer Deep Dive](https://youtu.be/eKEknwVZX04)
