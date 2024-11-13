@@ -10,3 +10,13 @@
   - *Definition:* A globally unique identifier derived from the block hash and the history of accepted PoX operations. This hash uniquely represents a specific Stacks block across all forks.  
   - *Class:* `StacksBlockId`
 
+- **Consensus Hash**
+
+- **MARF**
+
+- **Microblocks (pre-Nakamoto)**
+
+- **Tenure**
+
+- **Sortition**
+
