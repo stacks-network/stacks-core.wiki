@@ -30,8 +30,6 @@
 
 - **Merkle Tree**
 
-- **Merkle Root**
-
 - **Principal**
 
 - **VRF Proof**
