@@ -41,9 +41,10 @@
 
 - **Tenure**
 
-- *TokenTransferMemo*
- - *Rust struct:* `TokenTransferMemo`
+- **TokenTransferMemo**
+
  - 34 bytes of custom data that can be associated to the transaction
+ - *Rust struct:* `TokenTransferMemo`
 
 - **Sortition**
 
