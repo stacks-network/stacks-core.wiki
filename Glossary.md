@@ -15,10 +15,9 @@
   - *Rust struct:* `StacksBlockId`
 
 - **Burnchain**
+  - The chain of blocks that we "transfer" (Nakamoto) or "burn" (pre-Nakamoto) for Sortition. You can basically read it as the "bitcoin chain".
 
-  - *The chain of blocks that we "transfer" (Nakamoto) or "burn" (pre-Nakamoto) for Sortition. You can basically read it as the "bitcoin chain".
-
-  - *Every block in the burnchain constitutes a Tenure.
+  - Every block in the burnchain constitutes a Tenure.
 
 - **Burn Header Hash**
 
