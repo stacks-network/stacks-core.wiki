@@ -23,7 +23,7 @@
 
 - **Consensus Hash**
 
-This is the unique identifier of a Tenure. Blocks in the same Tenure, share the same Consensus Hash
+  - This is the unique identifier of a Tenure. Blocks in the same Tenure, share the same Consensus Hash
 
 - **Block Confirmation**
 
