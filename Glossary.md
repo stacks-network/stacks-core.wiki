@@ -16,9 +16,15 @@
 
 - **Burnchain**
 
+The chain of blocks that we "transfer" (Nakamoto) or "burn" (pre-Nakamoto) for Sortition. You can basically read it as the "bitcoin chain".
+
+Every block in the burnchain constitutes a Tenure.
+
 - **Burn Header Hash**
 
 - **Consensus Hash**
+
+This is the unique identifier of a Tenure. Blocks in the same Tenure, share the same Consensus Hash
 
 - **Block Confirmation**
 
